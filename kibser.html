@@ -27,11 +27,7 @@
     --radius:18px;
 }
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box}
 
 html{
     scroll-behavior:smooth;
@@ -48,11 +44,7 @@ body{
 }
 
 button{font-family:inherit}
-
-button:disabled{
-    opacity:.4;
-    cursor:not-allowed;
-}
+button:disabled{opacity:.4;cursor:not-allowed}
 
 .topbar{
     width:100%;
@@ -68,17 +60,8 @@ button:disabled{
     z-index:5;
 }
 
-.logo{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
-
-.logo img{
-    height:43px;
-    width:auto;
-    object-fit:contain;
-}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:43px;width:auto;object-fit:contain}
 
 .brand{
     font-size:14px;
@@ -155,10 +138,7 @@ button:disabled{
     font-size:11px;
 }
 
-.player-section{
-    margin-top:25px;
-    scroll-margin-top:12px;
-}
+.player-section{margin-top:25px;scroll-margin-top:12px}
 
 .section-label{
     color:var(--gold);
@@ -180,14 +160,9 @@ button:disabled{
     position:relative;
 }
 
-#player{
-    width:100%;
-    height:100%;
-    background:#000;
-}
+#player{width:100%;height:100%;background:#000}
 
-#player iframe,
-#player video{
+#player iframe,#player video{
     width:100%;
     height:100%;
     border:0;
@@ -268,10 +243,7 @@ button:disabled{
     transform:translateY(-1px);
 }
 
-#downloadBtn:disabled{
-    opacity:.7;
-    cursor:wait;
-}
+#downloadBtn:disabled{opacity:.7;cursor:wait}
 
 #downloadProgress{
     height:5px;
@@ -326,16 +298,9 @@ button:disabled{
     margin-bottom:15px;
 }
 
-.episodes-header h2{
-    font-size:19px;
-    font-weight:900;
-}
+.episodes-header h2{font-size:19px;font-weight:900}
 
-.episode-count{
-    color:var(--gold);
-    font-size:11px;
-    font-weight:800;
-}
+.episode-count{color:var(--gold);font-size:11px;font-weight:800}
 
 .episodes{
     display:grid;
@@ -381,15 +346,9 @@ button:disabled{
     color:var(--gold);
 }
 
-.episode.active .episode-number{
-    background:var(--gold);
-    color:#17120a;
-}
+.episode.active .episode-number{background:var(--gold);color:#17120a}
 
-.episode-info{
-    flex:1;
-    min-width:0;
-}
+.episode-info{flex:1;min-width:0}
 
 .episode-title{
     display:block;
@@ -408,11 +367,7 @@ button:disabled{
     margin-top:5px;
 }
 
-.episode-play{
-    color:var(--gold);
-    font-size:17px;
-    flex-shrink:0;
-}
+.episode-play{color:var(--gold);font-size:17px;flex-shrink:0}
 
 .empty-state{
     padding:35px 15px;
@@ -425,12 +380,7 @@ button:disabled{
     line-height:1.8;
 }
 
-.loading{
-    padding:45px 15px;
-    text-align:center;
-    color:var(--muted);
-    font-size:13px;
-}
+.loading{padding:45px 15px;text-align:center;color:var(--muted);font-size:13px}
 
 .spinner{
     width:28px;
@@ -459,36 +409,16 @@ button:disabled{
 }
 
 @media(max-width:540px){
-    .topbar{
-        padding:12px 15px;
-        min-height:65px;
-    }
-
+    .topbar{padding:12px 15px;min-height:65px}
     .logo img{height:36px}
     .brand{font-size:11px}
     .brand small{font-size:8px}
-
-    .back-btn{
-        padding:9px 12px;
-        font-size:10px;
-    }
-
+    .back-btn{padding:9px 12px;font-size:10px}
     .page{padding:22px 13px 45px}
-
-    .episodes{
-        grid-template-columns:1fr;
-        gap:9px;
-    }
-
+    .episodes{grid-template-columns:1fr;gap:9px}
     .episode{padding:12px}
-
     .player-nav{gap:8px}
-
-    .nav-btn{
-        padding:12px 8px;
-        font-size:11px;
-    }
-
+    .nav-btn{padding:12px 8px;font-size:11px}
     .episodes-header h2{font-size:17px}
 }
 </style>
@@ -498,17 +428,14 @@ button:disabled{
 
 <header class="topbar">
     <div class="logo">
-        <img src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png"
-             alt="BUSANSO Nation">
+        <img src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png" alt="BUSANSO Nation">
         <div class="brand">
             BUSANSO NATION
             <small>WITH KING VJ</small>
         </div>
     </div>
 
-    <button class="back-btn" onclick="history.back()">
-        ← GO BACK
-    </button>
+    <button class="back-btn" onclick="history.back()">← GO BACK</button>
 </header>
 
 <main class="page">
@@ -534,13 +461,8 @@ button:disabled{
         </div>
 
         <div class="player-nav">
-            <button class="nav-btn" id="prevBtn" disabled>
-                ◀ PREVIOUS
-            </button>
-
-            <button class="nav-btn" id="nextBtn" disabled>
-                NEXT EPISODE ▶
-            </button>
+            <button class="nav-btn" id="prevBtn" disabled>◀ PREVIOUS</button>
+            <button class="nav-btn" id="nextBtn" disabled>NEXT EPISODE ▶</button>
         </div>
 
         <div class="download-area">
@@ -590,7 +512,7 @@ const SUPABASE_URL =
     "https://dhkfhhybzcxdeoalcfqx.supabase.co";
 
 const SUPABASE_ANON_KEY =
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoa2ZoaHliemN4ZGVvYWxjZnF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MzQxNTEsImV4cCI6MjA4ODExMDE1MX0.jZ4NDNPJmO0Ji05TxDqCnzgLIIzKf9uCx3WrSgk2DaY";
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJIUzI1NiIsInJlZiI6ImRoa2ZoaHliemN4ZGVvYWxjZnF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MzQxNTEsImV4cCI6MjA4ODExMDE1MX0.jZ4NDNPJmO0Ji05TxDqCnzgLIIzKf9uCx3WrSgk2DaY";
 
 const supabase = createClient(
     SUPABASE_URL,
@@ -666,36 +588,105 @@ function showAccessError(message){
 }
 
 
-/* PROFILE LOOKUP */
+/* PROFILE LOOKUP
+   IMPORTANT:
+   profiles.id is BIGINT.
+   auth_user_id is UUID.
+   Never compare these two columns.
+*/
 
-async function findProfile(column,value){
+const PROFILE_FIELDS =
+    "id,auth_user_id,membership,package_type,expires_at,account_status,paid_status,device_id";
 
-    if(!value){
-        return {data:null,error:null};
-    }
+async function findProfileByAuthId(authId){
 
-    const {data,error} = await supabase
+    if(!authId) return {data:null,error:null};
+
+    return await supabase
         .from("profiles")
-        .select("membership,expires_at")
-        .eq(column,value)
+        .select(PROFILE_FIELDS)
+        .eq("auth_user_id",authId)
         .maybeSingle();
-
-    return {data,error};
 }
 
-async function findPackageType(column,value){
+async function findProfileByNumericId(profileId){
 
-    if(!value){
-        return {data:null,error:null};
+    if(!profileId) return {data:null,error:null};
+
+    return await supabase
+        .from("profiles")
+        .select(PROFILE_FIELDS)
+        .eq("id",profileId)
+        .maybeSingle();
+}
+
+
+/* VERIFY MEMBERSHIP DETAILS */
+
+function validateMembership(profile){
+
+    if(!profile){
+        return {
+            allowed:false,
+            reason:"PROFILE_NOT_FOUND"
+        };
     }
 
-    const {data,error} = await supabase
-        .from("profiles")
-        .select("package_type,expires_at")
-        .eq(column,value)
-        .maybeSingle();
+    const membership =
+        String(profile.membership || "")
+        .trim()
+        .toLowerCase();
 
-    return {data,error};
+    const accountStatus =
+        String(profile.account_status || "")
+        .trim()
+        .toLowerCase();
+
+    const expiryTime = profile.expires_at
+        ? new Date(profile.expires_at).getTime()
+        : NaN;
+
+    if(accountStatus !== "active"){
+        return {
+            allowed:false,
+            reason:"ACCOUNT_INACTIVE"
+        };
+    }
+
+    if(profile.paid_status !== true){
+        return {
+            allowed:false,
+            reason:"PAYMENT_NOT_CONFIRMED"
+        };
+    }
+
+    if(membership !== "kibanda"){
+        return {
+            allowed:false,
+            reason:"NOT_KIBANDA"
+        };
+    }
+
+    if(!Number.isFinite(expiryTime)){
+        return {
+            allowed:false,
+            reason:"INVALID_EXPIRY"
+        };
+    }
+
+    if(expiryTime <= Date.now()){
+        return {
+            allowed:false,
+            reason:"EXPIRED"
+        };
+    }
+
+    return {
+        allowed:true,
+        reason:"VALID",
+        membership,
+        expiryTime
+    };
 }
 
 
@@ -706,19 +697,30 @@ async function checkMembership(){
     let sessionUserId = "";
     let sessionError = null;
 
+    /*
+       Get the current Auth session.
+       A temporary session error must not automatically
+       send a potentially valid member to auth.html.
+    */
+
     try{
+
         const {data,error} = await supabase.auth.getSession();
 
         sessionError = error;
         sessionUserId = data?.session?.user?.id || "";
 
     }catch(error){
+
         sessionError = error;
     }
 
     if(sessionError){
         console.warn("SUPABASE SESSION CHECK:",sessionError);
     }
+
+
+    /* READ SAVED LOGIN DETAILS */
 
     const storedUserId =
         localStorage.getItem("user_id") || "";
@@ -728,187 +730,276 @@ async function checkMembership(){
         localStorage.getItem("supabase_auth_user_id") ||
         "";
 
-    const possibleUserIds = [
-        sessionUserId,
-        storedAuthUserId,
-        storedUserId
-    ].filter((value,index,array)=>
-        value && array.indexOf(value) === index
-    );
+    const storedDeviceId =
+        localStorage.getItem("device_id") || "";
 
-    if(!possibleUserIds.length){
+
+    /*
+       Do not compare UUIDs with profiles.id.
+
+       Only a numeric user_id can be used for the
+       legacy BIGINT profiles.id lookup.
+    */
+
+    const numericProfileId =
+        /^\d+$/.test(String(storedUserId).trim())
+            ? Number(storedUserId)
+            : null;
+
+    const validNumericProfileId =
+        Number.isSafeInteger(numericProfileId) &&
+        numericProfileId > 0
+            ? numericProfileId
+            : null;
+
+
+    /*
+       If no identity information exists, send the
+       visitor to the login page.
+
+       If there is saved identity information but
+       Supabase is temporarily unavailable, show a
+       retryable error instead of forcing a logout.
+    */
+
+    if(
+        !sessionUserId &&
+        !storedAuthUserId &&
+        !validNumericProfileId
+    ){
+
+        if(sessionError){
+
+            showAccessError(
+                "We could not verify your login because Supabase is temporarily unavailable. Please check your internet connection and try again."
+            );
+
+            return false;
+        }
+
         location.replace("auth.html");
         return false;
     }
+
 
     let profile = null;
     let lastError = null;
     let foundBy = "";
 
-    if(sessionUserId){
+
+    /* METHOD 1: AUTH-LINKED PROFILE */
+
+    const authIds = [
+        sessionUserId,
+        storedAuthUserId
+    ].filter((value,index,array)=>
+        value && array.indexOf(value) === index
+    );
+
+    for(const authId of authIds){
 
         for(let attempt=1;attempt<=2;attempt++){
 
-            const result = await findProfile(
-                "auth_user_id",
-                sessionUserId
-            );
+            const result = await findProfileByAuthId(authId);
 
-            if(result.data && !result.error){
+            if(result.error){
+
+                lastError = result.error;
+
+                console.warn(
+                    "AUTH PROFILE LOOKUP ERROR:",
+                    result.error
+                );
+
+            }else if(result.data){
+
                 profile = result.data;
                 foundBy = "auth_user_id";
                 break;
             }
 
-            if(result.error){
-                lastError = result.error;
-                console.warn("PROFILE LOOKUP BY auth_user_id:",result.error);
+            if(attempt < 2){
+                await wait(600);
             }
-
-            if(attempt<2) await wait(700);
         }
+
+        if(profile) break;
     }
 
-    if(!profile && sessionUserId){
+
+    /*
+       METHOD 2: LEGACY PROFILE
+
+       Older BUSANSO accounts have:
+       - numeric profiles.id
+       - auth_user_id = NULL
+       - device_id populated
+
+       Require BOTH the saved numeric profile ID
+       and the matching device ID.
+
+       Do not use a device ID by itself.
+    */
+
+    if(!profile && validNumericProfileId){
+
+        if(!storedDeviceId){
+
+            showAccessError(
+                "Your older BUSANSO account was detected, but its saved device ID is missing. Please sign in again using the same account on this device so your account can be verified."
+            );
+
+            return false;
+        }
 
         for(let attempt=1;attempt<=2;attempt++){
 
-            const result = await findProfile(
-                "id",
-                sessionUserId
-            );
-
-            if(result.data && !result.error){
-                profile = result.data;
-                foundBy = "id";
-                break;
-            }
+            const result =
+                await findProfileByNumericId(validNumericProfileId);
 
             if(result.error){
+
                 lastError = result.error;
-                console.warn("PROFILE LOOKUP BY id:",result.error);
+
+                console.warn(
+                    "LEGACY PROFILE LOOKUP ERROR:",
+                    result.error
+                );
+
+            }else if(result.data){
+
+                const legacyProfile = result.data;
+
+                const savedDevice =
+                    String(storedDeviceId).trim();
+
+                const profileDevice =
+                    String(legacyProfile.device_id || "").trim();
+
+                /*
+                   A legacy profile must match the saved
+                   device ID and must not belong to a
+                   different Auth UUID.
+                */
+
+                const deviceMatches =
+                    savedDevice &&
+                    profileDevice &&
+                    savedDevice === profileDevice;
+
+                const authLinkIsCompatible =
+                    !legacyProfile.auth_user_id ||
+                    (
+                        sessionUserId &&
+                        legacyProfile.auth_user_id === sessionUserId
+                    );
+
+                if(deviceMatches && authLinkIsCompatible){
+
+                    profile = legacyProfile;
+                    foundBy = "legacy_id_and_device";
+
+                    break;
+
+                }else{
+
+                    console.warn(
+                        "LEGACY PROFILE IDENTITY DID NOT MATCH",
+                        {
+                            profileId:legacyProfile.id,
+                            deviceMatches,
+                            authLinkIsCompatible
+                        }
+                    );
+                }
             }
 
-            if(attempt<2) await wait(700);
-        }
-    }
-
-    if(!profile && storedUserId && storedUserId !== sessionUserId){
-
-        const result = await findProfile("id",storedUserId);
-
-        if(result.data && !result.error){
-            profile = result.data;
-            foundBy = "stored_user_id";
-        }else if(result.error){
-            lastError = result.error;
-        }
-    }
-
-    if(!profile && storedAuthUserId && storedAuthUserId !== sessionUserId){
-
-        const result = await findProfile("id",storedAuthUserId);
-
-        if(result.data && !result.error){
-            profile = result.data;
-            foundBy = "stored_auth_user_id";
-        }else if(result.error){
-            lastError = result.error;
-        }
-    }
-
-    if(profile && !String(profile.membership || "").trim()){
-
-        let packageProfile = null;
-
-        const identityChecks = [];
-
-        if(foundBy === "auth_user_id" && sessionUserId){
-            identityChecks.push(["auth_user_id",sessionUserId]);
-        }
-
-        if(sessionUserId){
-            identityChecks.push(["id",sessionUserId]);
-        }
-
-        if(storedUserId){
-            identityChecks.push(["id",storedUserId]);
-        }
-
-        for(const [column,value] of identityChecks){
-
-            const result = await findPackageType(column,value);
-
-            if(result.data && !result.error){
-                packageProfile = result.data;
-                break;
-            }
-
-            if(result.error){
-                console.warn("PACKAGE TYPE LOOKUP:",result.error);
+            if(attempt < 2){
+                await wait(600);
             }
         }
-
-        if(packageProfile){
-            profile.membership = packageProfile.package_type;
-            profile.expires_at = packageProfile.expires_at;
-        }
     }
+
+
+    /* NO PROFILE FOUND */
 
     if(!profile){
 
-        console.error("KIBANDA PROFILE COULD NOT BE FOUND:",lastError);
+        console.error(
+            "KIBANDA PROFILE COULD NOT BE VERIFIED:",
+            lastError
+        );
 
         showAccessError(
-            "We detected your login, but could not find your membership record in Supabase. Your subscription has not been rejected. Please check your connection and try again."
+            lastError
+                ? "We could not complete membership verification because the database request failed. Your subscription has not been rejected. Check your internet connection and try again."
+                : "We could not match this login to a BUSANSO membership record. Please sign in using the account that owns the subscription, then try again."
         );
 
         return false;
     }
 
-    const membership =
-        String(profile.membership || "").trim().toLowerCase();
 
-    const expiresAt = profile.expires_at;
+    /* VERIFY SUBSCRIPTION */
 
-    const expiryTime = expiresAt
-        ? new Date(expiresAt).getTime()
-        : NaN;
+    const verification = validateMembership(profile);
 
     console.log("BUSANSO MEMBERSHIP VERIFICATION:",{
-        membership,
-        expiresAt,
+        profileId:profile.id,
         foundBy,
-        sessionUserId,
-        expiryTime
+        membership:profile.membership,
+        accountStatus:profile.account_status,
+        paidStatus:profile.paid_status,
+        expiresAt:profile.expires_at,
+        verification:verification.reason
     });
+
+
+    /*
+       Save the confirmed identity information.
+       Do not overwrite user_id with an Auth UUID.
+    */
 
     if(sessionUserId){
         localStorage.setItem("auth_user_id",sessionUserId);
     }
 
-    if(storedUserId){
-        localStorage.setItem("user_id",storedUserId);
-    }
+    localStorage.setItem("user_id",String(profile.id));
 
-    localStorage.setItem("membership",membership);
+    localStorage.setItem(
+        "membership",
+        String(profile.membership || "").toLowerCase()
+    );
 
-    if(expiresAt){
-        localStorage.setItem("expires_at",expiresAt);
+    if(profile.expires_at){
+        localStorage.setItem("expires_at",profile.expires_at);
     }else{
         localStorage.removeItem("expires_at");
     }
 
-    if(
-        membership !== "kibanda" ||
-        !Number.isFinite(expiryTime) ||
-        expiryTime <= Date.now()
-    ){
+
+    /* ACCESS DENIED */
+
+    if(!verification.allowed){
+
+        console.warn(
+            "KIBANDA ACCESS DENIED:",
+            verification.reason
+        );
+
         location.replace("kibwatch.html");
         return false;
     }
 
+
+    /* ACCESS GRANTED */
+
     document.documentElement.dataset.kibandaAccess = "granted";
+
+    console.log(
+        "BUSANSO KIBANDA ACCESS GRANTED:",
+        profile.id
+    );
 
     return true;
 }
@@ -1104,9 +1195,7 @@ function isBusansoR2(url){
     try{
         const parsed = new URL(url);
 
-        return (
-            parsed.hostname.toLowerCase() === "cdn.busanso.com"
-        );
+        return parsed.hostname.toLowerCase() === "cdn.busanso.com";
 
     }catch{
         return false;
@@ -1143,7 +1232,6 @@ function getDriveId(url){
     try{
 
         const parsed = new URL(url);
-
         const match = parsed.pathname.match(/\/d\/([^/]+)/);
 
         return match
@@ -1320,40 +1408,41 @@ function showDownloadMessage(message){
 }
 
 
-/*
-   BUILD THE R2 WORKER DOWNLOAD URL.
-
-   Original:
-   https://cdn.busanso.com/72hours-ep7.mp4
-
-   Worker:
-   https://cdn.busanso.com/download/72hours-ep7.mp4
-
-   The original URL remains unchanged for video playback.
-*/
+/* CLOUDFLARE R2 WORKER DOWNLOAD URL */
 
 function getR2DownloadUrl(originalUrl){
 
-    const parsed = new URL(originalUrl);
+    try{
 
-    if(!isBusansoR2(originalUrl)){
+        const parsed = new URL(originalUrl);
+
+        if(!isBusansoR2(originalUrl)){
+            return "";
+        }
+
+        let originalPath = parsed.pathname.replace(/^\/+/,"");
+
+        if(!originalPath){
+            return "";
+        }
+
+        if(!originalPath.startsWith("download/")){
+            originalPath = "download/" + originalPath;
+        }
+
+        const workerUrl = new URL(
+            "https://cdn.busanso.com/" + originalPath
+        );
+
+        workerUrl.search = parsed.search;
+
+        return workerUrl.toString();
+
+    }catch(error){
+
+        console.error("R2 DOWNLOAD URL ERROR:",error);
         return "";
     }
-
-    const originalPath = parsed.pathname.replace(/^\/+/,"");
-
-    if(!originalPath){
-        return "";
-    }
-
-    const workerUrl = new URL(
-        "https://cdn.busanso.com/download/" +
-        originalPath
-    );
-
-    workerUrl.search = parsed.search;
-
-    return workerUrl.toString();
 }
 
 
@@ -1421,8 +1510,9 @@ function downloadEpisode(originalUrl,episodeNumber){
     }
 
     /*
-       R2 videos use the Worker.
-       No fetch(), no Blob, and no CORS-dependent download.
+       R2 downloads use same-tab navigation.
+       The Worker must return Content-Disposition:
+       attachment; filename="episode.mp4"
     */
 
     if(isBusansoR2(originalUrl)){
@@ -1434,31 +1524,18 @@ function downloadEpisode(originalUrl,episodeNumber){
             return;
         }
 
-        const link = document.createElement("a");
-
-        link.href = downloadUrl;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-
-        document.body.appendChild(link);
-        link.click();
-        link.remove();
+        downloadBtn.disabled = true;
 
         showDownloadMessage(
-            "Your download request has been sent to the video server."
+            "Connecting to BUSANSO download server..."
         );
 
-        setTimeout(()=>{
-            progressText.style.display = "none";
-        },4000);
+        console.log("BUSANSO R2 DOWNLOAD:",downloadUrl);
+
+        window.location.assign(downloadUrl);
 
         return;
     }
-
-    /*
-       Other non-YouTube providers retain their original
-       link behavior. No remote file is fetched into memory.
-    */
 
     showOtherDownloadLink(originalUrl);
 }
@@ -1587,16 +1664,9 @@ async function startPage(){
 
         console.error("KIBSER PAGE ERROR:",error);
 
-        title.textContent = "Something went wrong";
-
-        episodeList.innerHTML = `
-            <div class="empty-state">
-                We could not load this series.
-                Please refresh and try again.
-            </div>
-        `;
-
-        episodeCount.textContent = "ERROR";
+        showAccessError(
+            "An unexpected error occurred while checking your account. Your subscription has not been rejected. Please try again."
+        );
     }
 }
 
