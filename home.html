@@ -1,1359 +1,1281 @@
 
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>
-Busanso Nation - Watch Luganda Translated Movies, Agasobanuye, Korean romantic Series, translated in Luganda by Uganda's Best VJ is King VJ
-</title>
+<title>BUSANSO Nation | Luganda Movies, Agasobanuye & Series by King VJ</title>
+<meta name="description" content="Watch Luganda translated movies, Agasobanuye films and translated series on BUSANSO Nation. Discover entertainment by King VJ The Busanso Master and download the BUSANSO app.">
+<meta name="keywords" content="BUSANSO Nation, Luganda movies, Agasobanuye, Luganda translated movies, King VJ, Ugandan movies, Luganda series">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.busanso.com/">
 
-<meta name="description" content="
-Busanso Nation brings you Luganda translated movies, Agasobanuye films, Korean translated series, and movies by popular VJs especially King VJ, The best VJ in Uganda King VJ The Busanso Master. Also download the Busanso Nation app from here
-">
+<meta name="theme-color" content="#090b10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BUSANSO Nation">
+<meta property="og:title" content="BUSANSO Nation | Luganda Movies, Agasobanuye & Series">
+<meta property="og:description" content="Watch Luganda translated movies, Agasobanuye films and translated series on BUSANSO Nation.">
+<meta property="og:url" content="https://www.busanso.com/">
+<meta property="og:image" content="https://i.ibb.co/hxgrLF35/BUSANSO-New.png">
+<meta name="twitter:card" content="summary_large_image">
 
-<meta name="keywords" content="
-BUSANSO,
-BUSANSO Nation,
-Busanso app,
-King VJ,
-VJ Emmy,
-VJ Junior,
-Luganda movies,
-Luganda translated movies,
-Agasobanuye,
-Korean translated series,
-Muno Watch,
-Munowatch,
-DJ Star,
-DJ Afro,
-VJ Ivan,
-VJ Nelly,
-VJ Mumba,
-VJ Sun,
-VJ Moon,
-VJ Ice P,
-Omutaka,
-Download Luganda movies
-">
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.busanso.com/#organization",
+      "name":"BUSANSO Nation",
+      "url":"https://www.busanso.com/",
+      "logo":{
+        "@type":"ImageObject",
+        "url":"https://i.ibb.co/hxgrLF35/BUSANSO-New.png"
+      },
+      "description":"An entertainment platform featuring Luganda translated movies, Agasobanuye films and translated series."
+    },
+    {
+      "@type":"Person",
+      "@id":"https://www.busanso.com/#creator",
+      "name":"King VJ The Busanso Master"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.busanso.com/#website",
+      "url":"https://www.busanso.com/",
+      "name":"BUSANSO Nation",
+      "publisher":{"@id":"https://www.busanso.com/#organization"},
+      "creator":{"@id":"https://www.busanso.com/#creator"},
+      "inLanguage":"en"
+    }
+  ]
+}
+</script>
 
 <style>
-
-
-/* ==============================
-GLOBAL RESET
-============================== */
-
+:root{
+    --bg:#090b10;
+    --surface:#11151d;
+    --surface2:#171d27;
+    --surface3:#202733;
+    --gold:#e8bd65;
+    --gold-light:#ffdc91;
+    --text:#f7f7f8;
+    --muted:#9aa3b2;
+    --line:rgba(255,255,255,.08);
+    --green:#20c875;
+    --red:#e34444;
+    --radius:18px;
+}
 
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
-
 
 html{
-scroll-behavior:smooth;
+    scroll-behavior:smooth;
+    scroll-padding-top:130px;
 }
-
 
 body{
-
-font-family:'Poppins',sans-serif;
-
-background:
-radial-gradient(circle at top left,#2563eb33,transparent 35%),
-radial-gradient(circle at bottom right,#22c55e33,transparent 40%),
-linear-gradient(180deg,#020617,#000);
-
-color:white;
-
-overflow-x:hidden;
-
-padding-top:95px;
-
+    font-family:'DM Sans',sans-serif;
+    background:
+        radial-gradient(ellipse at 5% 0%,rgba(176,126,44,.10),transparent 34%),
+        radial-gradient(ellipse at 100% 35%,rgba(30,75,105,.10),transparent 35%),
+        var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    overflow-x:hidden;
 }
 
+button,input{
+    font:inherit;
+}
 
+a{
+    color:inherit;
+}
 
-/* ==============================
-SCROLLBAR
-============================== */
-
+img{
+    display:block;
+    max-width:100%;
+}
 
 ::-webkit-scrollbar{
-
-width:5px;
-height:5px;
-
+    width:6px;
+    height:6px;
 }
-
 
 ::-webkit-scrollbar-thumb{
-
-background:#334155;
-
-border-radius:20px;
-
+    background:#39404d;
+    border-radius:20px;
 }
 
-
-
-/* ==============================
-HEADER
-============================== */
-.sticky-header{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-z-index:9999;
-background:linear-gradient(180deg,rgba(8,10,18,.98),rgba(2,6,23,.94));
-backdrop-filter:blur(20px);
-border-bottom:1px solid rgba(212,175,55,.22);
-box-shadow:0 8px 30px rgba(0,0,0,.35),0 0 22px rgba(212,175,55,.06);
+.site-header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(9,11,16,.94);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+    border-bottom:1px solid rgba(232,189,101,.15);
 }
 
-.header{
-
-height:85px;
-
-display:flex;
-
-align-items:center;
-
-gap:10px;
-
-padding:10px 12px;
-
+.header-main{
+    width:min(1500px,100%);
+    margin:auto;
+    min-height:76px;
+    padding:12px 24px;
+    display:flex;
+    align-items:center;
+    gap:20px;
 }
 
-
-.header img{
-
-height:42px;
-
-width:auto;
-
+.brand{
+    display:flex;
+    align-items:center;
+    flex-shrink:0;
+    text-decoration:none;
 }
 
+.brand img{
+    width:auto;
+    height:48px;
+    object-fit:contain;
+}
+
+.search-wrap{
+    flex:1;
+    max-width:650px;
+    position:relative;
+    margin-left:auto;
+}
+
+.search-wrap:before{
+    content:"⌕";
+    position:absolute;
+    left:17px;
+    top:50%;
+    transform:translateY(-53%);
+    color:var(--gold);
+    font-size:24px;
+    pointer-events:none;
+}
 
 .search-box{
-flex:0 1 230px;
-width:230px;
-height:34px;
-border-radius:18px;
-border:1px solid rgba(212,175,55,.45);
-outline:none;
-padding:0 12px;
-background:rgba(15,23,42,.9);
-color:#fff;
-font-size:12px;
-box-shadow:inset 0 0 12px rgba(212,175,55,.06),0 0 10px rgba(212,175,55,.08);
-transition:.25s ease;
+    width:100%;
+    height:46px;
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.11);
+    background:#151a23;
+    outline:none;
+    color:white;
+    padding:0 20px 0 48px;
+    font-size:13px;
+    transition:.25s ease;
+}
+
+.search-box::placeholder{
+    color:#8c96a5;
 }
 
 .search-box:focus{
-border-color:#f6d365;
-box-shadow:0 0 0 2px rgba(212,175,55,.12),0 0 18px rgba(212,175,55,.18);
+    border-color:rgba(232,189,101,.7);
+    box-shadow:0 0 0 3px rgba(232,189,101,.09);
 }
-
-@media(max-width:600px){
-.search-box{
-flex:1 1 auto;
-width:auto;
-max-width:145px;
-height:32px;
-font-size:11px;
-padding:0 10px;
-}
-}
-
-
-.search-box::placeholder{
-
-color:#94a3b8;
-
-}
-
-
 
 .login-main{
-width:82px;
-padding:8px 6px;
-border-radius:20px;
-background:linear-gradient(135deg,#b8860b,#f6d365,#b8860b);
-color:#120d02;
-text-decoration:none;
-font-size:10px;
-font-weight:800;
-text-align:center;
-border:1px solid rgba(255,230,140,.75);
-box-shadow:0 0 14px rgba(212,175,55,.22),inset 0 1px rgba(255,255,255,.5);
-white-space:nowrap;
-transition:.2s ease;
+    min-width:112px;
+    height:43px;
+    padding:0 16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:30px;
+    background:linear-gradient(135deg,#a87525,#f2ce7c,#c18b35);
+    color:#181106;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:900;
+    white-space:nowrap;
+    box-shadow:0 5px 20px rgba(198,148,59,.17);
+    transition:.2s ease;
 }
 
 .login-main:hover{
-transform:translateY(-1px);
-box-shadow:0 0 22px rgba(212,175,55,.35);
-}
-
-.birthday-main{
-width:82px;
-padding:8px 5px;
-border-radius:20px;
-background:linear-gradient(135deg,#4c1d95,#9333ea,#f59e0b);
-color:#fff;
-text-decoration:none;
-font-size:10px;
-font-weight:800;
-text-align:center;
-border:1px solid rgba(255,255,255,.25);
-box-shadow:0 0 14px rgba(147,51,234,.25);
-white-space:nowrap;
-transition:.2s ease;
-}
-
-.birthday-main:hover{
-transform:translateY(-1px);
-box-shadow:0 0 22px rgba(147,51,234,.4);
-}
-
-@media(max-width:600px){
-.login-main,.birthday-main{width:70px;font-size:9px;padding:8px 3px;}
-}
-
-.top-action{
-top:92px;
+    transform:translateY(-2px);
+    box-shadow:0 8px 25px rgba(198,148,59,.3);
 }
 
 #welcomeUser{
-margin-top:5px;
-padding-bottom:12px;
+    text-align:center;
+    color:#c6ccd5;
+    font-size:12px;
+    padding:0 12px 10px;
 }
 
-
-.pay-btn{
-
-right:12px;
-
+.main-nav{
+    width:min(1500px,100%);
+    margin:auto;
+    padding:0 24px 13px;
+    display:flex;
+    align-items:center;
+    gap:9px;
+    overflow-x:auto;
+    scrollbar-width:none;
 }
 
-
-.agent-btn{
-
-left:12px;
-
+.main-nav::-webkit-scrollbar{
+    display:none;
 }
 
-/* ==============================
-WELCOME USER
-============================== */
-
-
-#welcomeUser{
-
-text-align:center;
-
-font-size:14px;
-
-color:#cbd5e1;
-
-padding-bottom:8px;
-
+.nav-link{
+    text-decoration:none;
+    color:#c3c9d3;
+    background:rgba(255,255,255,.045);
+    border:1px solid var(--line);
+    padding:9px 17px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:700;
+    white-space:nowrap;
+    transition:.2s ease;
 }
 
-
-
-/* ==============================
-HERO SLIDER
-============================== */
-
-
-.hero-slider{
-
-width:100%;
-
-overflow:hidden;
-
+.nav-link:hover,
+.nav-link.active{
+    color:#171106;
+    background:var(--gold);
+    border-color:var(--gold);
 }
 
+.nav-link.app-link{
+    color:var(--gold-light);
+    border-color:rgba(232,189,101,.35);
+    background:rgba(232,189,101,.08);
+}
 
+.nav-link.app-link:hover{
+    background:var(--gold);
+    color:#171106;
+}
+
+/* HERO */
+
+.hero-area{
+    width:min(1500px,100%);
+    margin:22px auto 0;
+    padding:0 24px;
+}
+
+.hero-shell{
+    position:relative;
+    overflow:hidden;
+    border-radius:25px;
+    background:#151923;
+    border:1px solid rgba(255,255,255,.09);
+    box-shadow:0 20px 65px rgba(0,0,0,.28);
+}
 
 .hero-track{
-
-display:flex;
-
-width:100%;
-
-overflow-x:auto;
-
-scroll-snap-type:x mandatory;
-
-scroll-behavior:smooth;
-
+    display:flex;
+    width:100%;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    scroll-behavior:smooth;
+    scrollbar-width:none;
 }
-
-
 
 .hero-track::-webkit-scrollbar{
-
-display:none;
-
+    display:none;
 }
-
-
 
 .hero-poster{
-
-flex:0 0 100%;
-
-height:260px;
-
-position:relative;
-
-scroll-snap-align:center;
-
-overflow:hidden;
-
-cursor:pointer;
-
+    position:relative;
+    flex:0 0 100%;
+    height:clamp(260px,36vw,460px);
+    overflow:hidden;
+    scroll-snap-align:center;
+    cursor:pointer;
+    display:block;
+    color:white;
+    text-decoration:none;
+    background:#171d27;
 }
-
-
 
 .hero-poster img{
-
-width:100%;
-
-height:100%;
-
-object-fit:cover;
-
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 35%;
+    transition:transform 1s ease;
 }
 
+.hero-poster:hover img{
+    transform:scale(1.035);
+}
 
+.hero-poster:after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(90deg,rgba(4,6,10,.94) 0%,rgba(4,6,10,.65) 40%,rgba(4,6,10,.05) 100%),
+        linear-gradient(0deg,rgba(4,6,10,.65),transparent 55%);
+    pointer-events:none;
+}
 
 .hero-overlay{
-
-position:absolute;
-
-inset:0;
-
-display:flex;
-
-align-items:flex-end;
-
-padding:25px;
-
-background:
-linear-gradient(
-to top,
-rgba(0,0,0,.9),
-transparent
-);
-
+    position:absolute;
+    inset:0;
+    z-index:2;
+    display:flex;
+    align-items:flex-end;
+    padding:clamp(22px,5vw,65px);
+    pointer-events:none;
 }
 
+.hero-copy{
+    max-width:620px;
+}
 
+.hero-eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    color:var(--gold-light);
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:13px;
+}
+
+.hero-eyebrow:before{
+    content:"";
+    width:22px;
+    height:2px;
+    background:var(--gold);
+}
 
 .hero-title{
-
-font-size:28px;
-
-font-weight:800;
-
-text-shadow:
-0 3px 15px black;
-
+    font-family:'Outfit',sans-serif;
+    font-size:clamp(28px,5vw,58px);
+    line-height:1.02;
+    font-weight:900;
+    letter-spacing:-1.5px;
+    text-shadow:0 5px 25px #000;
+    max-width:650px;
 }
-
-
 
 .hero-description{
-
-margin-top:8px;
-
-color:#e2e8f0;
-
-font-size:14px;
-
+    color:#d5d9df;
+    font-size:clamp(11px,1.3vw,14px);
+    line-height:1.7;
+    margin-top:13px;
+    max-width:470px;
 }
-
-
-
-/* HERO DOTS */
-
 
 .hero-dots{
-
-display:flex;
-
-justify-content:center;
-
-gap:8px;
-
-padding:15px;
-
+    position:absolute;
+    z-index:5;
+    right:25px;
+    bottom:24px;
+    display:flex;
+    align-items:center;
+    gap:7px;
 }
-
-
 
 .hero-dot{
-
-height:8px;
-
-width:8px;
-
-background:#475569;
-
-border-radius:20px;
-
-transition:.3s;
-
+    border:0;
+    width:7px;
+    height:7px;
+    border-radius:20px;
+    background:rgba(255,255,255,.45);
+    cursor:pointer;
+    transition:.25s;
 }
-
-
 
 .hero-dot.active{
-
-width:25px;
-
-background:#38bdf8;
-
+    width:25px;
+    background:var(--gold);
 }
-
-
-
-/* ==============================
-MAIN CONTENT
-============================== */
-
-
-.main-content{
-
-padding-bottom:100px;
-
-}
-
-
-
-.section{
-
-margin:20px 12px;
-
-padding:18px;
-
-background:
-rgba(255,255,255,.03);
-
-border:
-1px solid rgba(255,255,255,.05);
-
-border-radius:24px;
-
-}
-
-
-
-.section h3{
-
-font-size:20px;
-
-margin-bottom:18px;
-
-font-weight:800;
-
-background:
-linear-gradient(90deg,#22c55e,#38bdf8);
-
--webkit-background-clip:text;
-
--webkit-text-fill-color:transparent;
-
-}
-
-
-/* ==============================
-CONTENT GRID
-============================== */
-
-
-.slider{
-
-display:grid;
-
-grid-template-columns:
-repeat(3,1fr);
-
-gap:14px;
-
-}
-
-
-.card{
-
-width:100%;
-
-animation:fadeUp .4s ease;
-
-}
-
-
-
-.card:hover{
-
-transform:translateY(-5px);
-
-}
-
-
-
-.poster{
-
-position:relative;
-
-}
-
-
-
-.poster img{
-
-width:100%;
-
-aspect-ratio:2/3;
-
-object-fit:cover;
-
-border-radius:18px;
-
-box-shadow:
-0 10px 25px rgba(0,0,0,.5);
-
-}
-
-
-
-/* BADGES REMOVED */
-
-
-/* CARD TITLE */
-
-
-.card-title{
-
-font-size:13px;
-
-font-weight:600;
-
-margin-top:10px;
-
-line-height:1.4;
-
-min-height:38px;
-
-}
-/* ==============================
-SKELETON
-============================== */
-
-
-.skeleton-card{
-
-width:100%;
-
-aspect-ratio:2/3;
-
-border-radius:18px;
-
-background:
-linear-gradient(
-90deg,
-#1e293b,
-#334155,
-#1e293b
-);
-
-background-size:200%;
-
-animation:skeleton 1.3s infinite;
-
-}
-
-
 
 .hero-skeleton{
-
-flex:0 0 100%;
-height:260px;
-
-background:
-linear-gradient(
-90deg,
-#1e293b,
-#334155,
-#1e293b
-);
-
-background-size:200%;
-
-animation:skeleton 1.3s infinite;
-
+    flex:0 0 100%;
+    height:clamp(260px,36vw,460px);
+    background:linear-gradient(100deg,#171d27,#252d3a,#171d27);
+    background-size:200% 100%;
+    animation:skeleton 1.4s infinite;
 }
 
-/* ==============================
-WHATSAPP FLOAT BUTTON
-============================== */
+/* INTRO STRIP */
 
-
-.whatsapp-float{
-
-position:fixed;
-
-right:18px;
-
-bottom:100px;
-
-width:60px;
-
-height:60px;
-
-border-radius:50%;
-
-background:#25D366;
-
-display:flex;
-
-align-items:center;
-
-justify-content:center;
-
-z-index:9999;
-
-box-shadow:
-0 10px 30px rgba(0,0,0,.5);
-
+.intro-strip{
+    width:min(1450px,100%);
+    margin:18px auto 0;
+    padding:0 24px;
 }
 
-
-
-.whatsapp-float img{
-
-width:32px;
-
-height:32px;
-
+.intro-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:17px 21px;
+    border:1px solid rgba(232,189,101,.16);
+    background:linear-gradient(110deg,rgba(232,189,101,.08),rgba(255,255,255,.025));
+    border-radius:16px;
 }
 
-
-
-
-
-
-
-
-/* ==============================
-NOTIFICATION MODAL
-============================== */
-
-
-.notification-modal{
-
-position:fixed;
-
-inset:0;
-
-display:none;
-
-align-items:center;
-
-justify-content:center;
-
-background:
-rgba(0,0,0,.75);
-
-z-index:999999;
-
+.intro-text strong{
+    display:block;
+    font-family:'Outfit',sans-serif;
+    font-size:15px;
+    margin-bottom:3px;
 }
 
-
-
-.notification-box{
-
-width:min(92%,420px);
-
-background:#0f172a;
-
-padding:25px;
-
-border-radius:25px;
-
-box-shadow:
-0 20px 60px rgba(0,0,0,.7);
-
+.intro-text span{
+    color:var(--muted);
+    font-size:11px;
+    line-height:1.5;
 }
 
-
-
-.notification-title{
-
-font-size:22px;
-
-font-weight:800;
-
-margin-bottom:10px;
-
+.intro-tag{
+    flex-shrink:0;
+    color:var(--gold-light);
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:1px;
+    padding:9px 13px;
+    border:1px solid rgba(232,189,101,.28);
+    border-radius:30px;
+    background:rgba(232,189,101,.07);
 }
 
+/* CONTENT SECTIONS */
 
-
-.notification-message{
-
-color:#cbd5e1;
-
-line-height:1.7;
-
-margin-bottom:20px;
-
+.main-content{
+    width:min(1500px,100%);
+    margin:auto;
+    padding:8px 24px 100px;
 }
-
-
-
-.notification-close{
-
-flex:1;
-
-padding:14px;
-
-border:none;
-
-border-radius:16px;
-
-background:
-linear-gradient(135deg,#2563eb,#38bdf8);
-
-color:white;
-
-font-weight:700;
-
-cursor:pointer;
-
-}
-
-
-
-/* ==============================
-ANIMATIONS
-============================== */
-
-
-@keyframes skeleton{
-
-
-0%{
-
-background-position:200% 0;
-
-}
-
-
-100%{
-
-background-position:-200% 0;
-
-}
-
-
-}
-
-
-
-@keyframes fadeUp{
-
-
-from{
-
-opacity:0;
-
-transform:translateY(20px);
-
-}
-
-
-to{
-
-opacity:1;
-
-transform:none;
-
-}
-
-
-}
-
-
-
-/* ==============================
-RESPONSIVE
-============================== */
-
-
-@media(max-width:700px){
-
-
-.header img{
-
-height:38px;
-
-}
-
-
-.hero-poster{
-
-height:220px;
-
-}
-
-
-
-.hero-title{
-
-font-size:22px;
-
-}
-
-
 
 .section{
-
-margin:15px 8px;
-
-padding:15px;
-
+    margin-top:34px;
 }
 
+.section-heading{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    margin-bottom:17px;
+}
 
+.heading-left{
+    display:flex;
+    align-items:center;
+    gap:11px;
+}
+
+.heading-icon{
+    width:38px;
+    height:38px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(232,189,101,.11);
+    border:1px solid rgba(232,189,101,.18);
+    font-size:17px;
+}
+
+.section h2{
+    font-family:'Outfit',sans-serif;
+    font-size:clamp(17px,2vw,21px);
+    font-weight:800;
+    letter-spacing:-.3px;
+}
+
+.section-subtitle{
+    color:var(--muted);
+    font-size:10px;
+    margin-top:3px;
+}
+
+.section-mark{
+    color:var(--gold);
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
 
 .slider{
-
-grid-template-columns:
-repeat(3,1fr);
-
-gap:10px;
-
+    display:grid;
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:18px 13px;
 }
 
+.card{
+    min-width:0;
+    cursor:pointer;
+    animation:fadeUp .4s ease both;
+    transition:transform .25s ease;
+}
 
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card-link{
+    display:block;
+    color:inherit;
+    text-decoration:none;
+}
+
+.poster{
+    position:relative;
+    overflow:hidden;
+    border-radius:13px;
+    background:#1a202b;
+    aspect-ratio:2/3;
+    border:1px solid rgba(255,255,255,.07);
+    box-shadow:0 9px 24px rgba(0,0,0,.24);
+}
+
+.poster:after{
+    content:"";
+    position:absolute;
+    inset:45% 0 0;
+    background:linear-gradient(transparent,rgba(0,0,0,.32));
+    pointer-events:none;
+}
+
+.poster img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .45s ease;
+}
+
+.card:hover .poster img{
+    transform:scale(1.055);
+}
 
 .card-title{
-
-font-size:12px;
-
-}
-}
-
-
-
-@media(max-width:360px){
-
-
-.slider{
-
-grid-template-columns:
-repeat(2,1fr);
-
+    font-size:12px;
+    line-height:1.45;
+    font-weight:700;
+    color:#e9ebef;
+    margin-top:9px;
+    min-height:35px;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+    transition:color .2s;
 }
 
-
-
-.hero-poster{
-
-height:200px;
-
+.card:hover .card-title{
+    color:var(--gold-light);
 }
 
-
-
+.skeleton-card{
+    aspect-ratio:2/3;
+    width:100%;
+    border-radius:13px;
+    background:linear-gradient(100deg,#171d27,#252d3a,#171d27);
+    background-size:200% 100%;
+    animation:skeleton 1.4s infinite;
 }
 
-
-
-
-/* ==============================
-ADAPTIVE PREMIUM LOCK
-============================== */
-
-
-.locked{
-
-opacity:.8;
-
+.empty-message{
+    grid-column:1/-1;
+    color:var(--muted);
+    padding:25px 10px;
+    text-align:center;
+    font-size:13px;
 }
 
+/* AD AREA */
 
-
-.locked
-.premium-gold-line{
-height:2px;
-width:92%;
-max-width:900px;
-margin:0 auto;
-background:linear-gradient(90deg,transparent,#d4af37,#f6d365,#d4af37,transparent);
-box-shadow:0 0 12px rgba(212,175,55,.28);
+.ad-banner{
+    min-height:10px;
+    text-align:center;
+    margin:35px auto;
+    overflow:hidden;
 }
 
-/* ==============================
-END STYLE
-============================== */
+/* WHATSAPP */
 
+.whatsapp-float{
+    position:fixed;
+    right:22px;
+    bottom:25px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#20c875;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:900;
+    box-shadow:0 8px 28px rgba(0,0,0,.45);
+    border:3px solid rgba(255,255,255,.16);
+    transition:.2s;
+}
 
-.poster{cursor:pointer;}\n</style>
+.whatsapp-float:hover{
+    transform:translateY(-4px) scale(1.04);
+}
 
+.whatsapp-float img{
+    width:29px;
+    height:29px;
+}
+
+/* NOTIFICATION */
+
+.notification-modal{
+    position:fixed;
+    inset:0;
+    z-index:99999;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:rgba(0,0,0,.78);
+    backdrop-filter:blur(7px);
+}
+
+.notification-box{
+    width:min(100%,420px);
+    padding:28px;
+    border-radius:22px;
+    border:1px solid rgba(232,189,101,.22);
+    background:#151a23;
+    box-shadow:0 25px 80px rgba(0,0,0,.55);
+}
+
+.notification-title{
+    font-family:'Outfit',sans-serif;
+    font-size:23px;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.notification-message{
+    color:#bac2ce;
+    font-size:13px;
+    line-height:1.7;
+    margin-bottom:22px;
+}
+
+.notification-close{
+    width:100%;
+    padding:13px;
+    border:0;
+    border-radius:13px;
+    background:linear-gradient(135deg,#b88636,#f0cb79);
+    color:#171106;
+    font-weight:900;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+.site-footer{
+    border-top:1px solid var(--line);
+    padding:25px 20px 35px;
+    text-align:center;
+    color:#737d8c;
+    font-size:10px;
+    line-height:1.8;
+}
+
+.site-footer strong{
+    color:#d6b46e;
+}
+
+/* ANIMATIONS */
+
+@keyframes skeleton{
+    0%{background-position:200% 0}
+    100%{background-position:-200% 0}
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(12px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+    .slider{
+        grid-template-columns:repeat(5,minmax(0,1fr));
+    }
+}
+
+@media(max-width:800px){
+    .header-main{
+        padding:10px 14px;
+        gap:11px;
+        min-height:67px;
+    }
+
+    .brand img{
+        height:40px;
+    }
+
+    .search-box{
+        height:40px;
+        font-size:11px;
+        padding-left:39px;
+    }
+
+    .search-wrap:before{
+        left:13px;
+    }
+
+    .login-main{
+        min-width:88px;
+        height:39px;
+        font-size:10px;
+        padding:0 10px;
+    }
+
+    .main-nav{
+        padding:0 14px 11px;
+    }
+
+    .hero-area{
+        padding:0 14px;
+        margin-top:15px;
+    }
+
+    .hero-poster{
+        height:300px;
+    }
+
+    .hero-overlay{
+        padding:25px;
+    }
+
+    .intro-strip{
+        padding:0 14px;
+    }
+
+    .main-content{
+        padding-left:14px;
+        padding-right:14px;
+    }
+
+    .slider{
+        grid-template-columns:repeat(4,minmax(0,1fr));
+        gap:15px 11px;
+    }
+
+    .section{
+        margin-top:28px;
+    }
+}
+
+@media(max-width:560px){
+    .header-main{
+        gap:8px;
+        min-height:62px;
+        padding:9px 10px;
+    }
+
+    .brand img{
+        height:34px;
+    }
+
+    .search-box{
+        height:36px;
+        font-size:10px;
+        padding-right:8px;
+    }
+
+    .login-main{
+        min-width:72px;
+        height:36px;
+        font-size:9px;
+        padding:0 7px;
+    }
+
+    .main-nav{
+        gap:7px;
+        padding:0 10px 10px;
+    }
+
+    .nav-link{
+        font-size:10px;
+        padding:8px 13px;
+    }
+
+    .hero-area{
+        padding:0 10px;
+        margin-top:12px;
+    }
+
+    .hero-shell{
+        border-radius:18px;
+    }
+
+    .hero-poster{
+        height:245px;
+    }
+
+    .hero-poster:after{
+        background:
+            linear-gradient(0deg,rgba(4,6,10,.94),rgba(4,6,10,.04) 85%);
+    }
+
+    .hero-overlay{
+        padding:18px;
+    }
+
+    .hero-title{
+        font-size:27px;
+        letter-spacing:-.7px;
+    }
+
+    .hero-description{
+        font-size:10px;
+        max-width:270px;
+        margin-top:8px;
+    }
+
+    .hero-eyebrow{
+        font-size:8px;
+        margin-bottom:8px;
+    }
+
+    .hero-dots{
+        right:16px;
+        bottom:15px;
+    }
+
+    .intro-strip{
+        padding:0 10px;
+        margin-top:12px;
+    }
+
+    .intro-inner{
+        padding:13px;
+        gap:10px;
+    }
+
+    .intro-text strong{
+        font-size:12px;
+    }
+
+    .intro-text span{
+        font-size:9px;
+    }
+
+    .intro-tag{
+        font-size:8px;
+        padding:7px 9px;
+    }
+
+    .main-content{
+        padding:5px 10px 90px;
+    }
+
+    .section{
+        margin-top:25px;
+    }
+
+    .section-heading{
+        margin-bottom:12px;
+    }
+
+    .heading-icon{
+        width:32px;
+        height:32px;
+        border-radius:10px;
+        font-size:14px;
+    }
+
+    .section h2{
+        font-size:16px;
+    }
+
+    .section-subtitle{
+        font-size:9px;
+    }
+
+    .section-mark{
+        font-size:8px;
+    }
+
+    .slider{
+        grid-template-columns:repeat(3,minmax(0,1fr));
+        gap:15px 9px;
+    }
+
+    .poster{
+        border-radius:10px;
+    }
+
+    .card-title{
+        font-size:10px;
+        margin-top:7px;
+        min-height:29px;
+    }
+
+    .whatsapp-float{
+        width:48px;
+        height:48px;
+        right:14px;
+        bottom:18px;
+    }
+
+    .whatsapp-float img{
+        width:25px;
+        height:25px;
+    }
+}
+
+@media(max-width:350px){
+    .brand img{
+        height:30px;
+    }
+
+    .header-main{
+        gap:6px;
+    }
+
+    .login-main{
+        min-width:65px;
+        font-size:8px;
+    }
+
+    .slider{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+    *,*:before,*:after{
+        scroll-behavior:auto!important;
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+    }
+}
+</style>
 </head>
+
 <body>
 
+<!-- HEADER -->
+<header class="site-header">
+    <div class="header-main">
 
-<!-- ==============================
-STICKY HEADER
-============================== -->
-<div class="sticky-header">
+        <a href="home.html" class="brand" aria-label="BUSANSO Nation home">
+            <img
+                src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png"
+                alt="BUSANSO Nation"
+            >
+        </a>
 
-<div class="header">
+        <div class="search-wrap">
+            <input
+                id="searchBox"
+                class="search-box"
+                type="search"
+                placeholder="Search movies and series..."
+                autocomplete="off"
+            >
+        </div>
 
+        <a
+            href="auth.html"
+            id="loginButton"
+            class="login-main"
+        >🔐 LOGIN</a>
 
-<img src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png">
+    </div>
 
+    <div id="welcomeUser"></div>
 
-<input 
-id="searchBox"
-class="search-box"
-placeholder="🔍 Search movies & series..."
+    <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="home.html">Home</a>
+        <a class="nav-link" href="#moviesBox">Movies</a>
+        <a class="nav-link" href="#seriesBox">Series</a>
+        <a class="nav-link" href="#freeMoviesBox">Free Movies</a>
+        <a class="nav-link" href="#freeSeriesBox">Free Series</a>
+        <a class="nav-link app-link" href="/installer">⬇ BUSANSO App</a>
+    </nav>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="hero-area" aria-label="Featured entertainment">
+    <div class="hero-shell">
+
+        <div class="hero-track" id="heroSlider">
+            <div class="hero-skeleton"></div>
+            <div class="hero-skeleton"></div>
+            <div class="hero-skeleton"></div>
+        </div>
+
+        <div class="hero-dots" id="heroDots"></div>
+
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro-strip">
+    <div class="intro-inner">
+        <div class="intro-text">
+            <strong>Welcome to BUSANSO Nation</strong>
+            <span>Enjoy Luganda translated movies, Agasobanuye films and series by King VJ The Busanso Master.</span>
+        </div>
+        <a class="intro-tag" href="/installer" style="text-decoration:none">
+            BUSANSO APP
+        </a>
+    </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- TRENDING -->
+    <section class="section" aria-label="Trending titles">
+        <div class="section-heading">
+            <div class="heading-left">
+                <div class="heading-icon">🔥</div>
+                <div>
+                    <h2>Hottest Right Now</h2>
+                    <div class="section-subtitle">Popular entertainment on BUSANSO</div>
+                </div>
+            </div>
+            <span class="section-mark">TRENDING</span>
+        </div>
+
+        <div class="slider" id="trendingBox">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+    </section>
+
+    <!-- MOVIES -->
+    <section class="section" aria-label="Fresh movies">
+        <div class="section-heading">
+            <div class="heading-left">
+                <div class="heading-icon">🎬</div>
+                <div>
+                    <h2>Fresh Movies</h2>
+                    <div class="section-subtitle">Discover the latest movie arrivals</div>
+                </div>
+            </div>
+            <span class="section-mark">MOVIES</span>
+        </div>
+
+        <div class="slider" id="moviesBox">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+    </section>
+
+    <!-- SERIES -->
+    <section class="section" aria-label="Fresh series">
+        <div class="section-heading">
+            <div class="heading-left">
+                <div class="heading-icon">📺</div>
+                <div>
+                    <h2>Fresh Series</h2>
+                    <div class="section-subtitle">Follow your favourite series</div>
+                </div>
+            </div>
+            <span class="section-mark">SERIES</span>
+        </div>
+
+        <div class="slider" id="seriesBox">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+    </section>
+
+    <!-- ADVERTISEMENT -->
+    <div class="ad-banner">
+        <script>
+        function loadBannerAd(){
+            window.atOptions={
+                'key':'1c9ccdb756a82c4d663014a338917bd7',
+                'format':'iframe',
+                'height':250,
+                'width':300,
+                'params':{}
+            };
+
+            const s=document.createElement("script");
+            s.src="https://www.highperformanceformat.com/1c9ccdb756a82c4d663014a338917bd7/invoke.js";
+            s.async=true;
+            document.body.appendChild(s);
+        }
+
+        document.addEventListener("DOMContentLoaded",()=>{
+            if(!/Mobi|Android/i.test(navigator.userAgent)){
+                loadBannerAd();
+            }
+        });
+        </script>
+    </div>
+
+    <!-- FREE MOVIES -->
+    <section class="section" aria-label="Free movies">
+        <div class="section-heading">
+            <div class="heading-left">
+                <div class="heading-icon">🎁</div>
+                <div>
+                    <h2>Free Movies</h2>
+                    <div class="section-subtitle">Movies available to everyone</div>
+                </div>
+            </div>
+            <span class="section-mark">FREE ACCESS</span>
+        </div>
+
+        <div class="slider" id="freeMoviesBox">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+    </section>
+
+    <!-- FREE SERIES -->
+    <section class="section" aria-label="Free series">
+        <div class="section-heading">
+            <div class="heading-left">
+                <div class="heading-icon">🎁</div>
+                <div>
+                    <h2>Free Series</h2>
+                    <div class="section-subtitle">Explore series available to everyone</div>
+                </div>
+            </div>
+            <span class="section-mark">FREE ACCESS</span>
+        </div>
+
+        <div class="slider" id="freeSeriesBox">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <strong>BUSANSO NATION</strong><br>
+    With King VJ The Busanso Master<br>
+    Luganda translated movies, Agasobanuye and series.
+</footer>
+
+<!-- WHATSAPP -->
+<a
+    href="https://wa.me/256703888884"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contact BUSANSO on WhatsApp"
 >
-
-
-<a href="auth.html"
-id="loginButton"
-class="login-main">
-📝 CREATE ACCOUNT
+    <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp"
+    >
 </a>
 
-<a href="donate.html" class="birthday-main">
-🎂 FOR KIDS
-</a>
-
-
+<!-- NOTIFICATION MODAL -->
+<div id="messageModal" class="notification-modal">
+    <div class="notification-box">
+        <div id="messageTitle" class="notification-title"></div>
+        <div id="messageText" class="notification-message"></div>
+        <button onclick="closeMessage()" class="notification-close">OK</button>
+    </div>
 </div>
 
-
-<div id="welcomeUser"></div>
-
-
-</div>
-
-<!-- ==============================
-HERO SLIDER
-============================== -->
-
-
-<div class="hero-slider">
-
-
-<div class="hero-track"
-id="heroSlider">
-
-
-<div class="hero-skeleton"></div>
-
-<div class="hero-skeleton"></div>
-
-<div class="hero-skeleton"></div>
-
-
-</div>
-
-
-
-<div class="hero-dots"
-id="heroDots">
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- ==============================
-MAIN CONTENT
-============================== -->
-
-
-<div class="main-content">
-
-
-
-
-
-<!-- ==============================
-TRENDING
-============================== -->
-
-
-<div class="section">
-
-
-<h3>
-
-🔥 Hottest Right Now
-
-</h3>
-
-
-<div class="slider"
-id="trendingBox">
-
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- ==============================
-MOVIES
-============================== -->
-
-
-<div class="section">
-
-
-<h3>
-
-🎬 Fresh Movies
-
-</h3>
-
-
-
-<div class="slider"
-id="moviesBox">
-
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- ==============================
-SERIES
-============================== -->
-
-
-<div class="section">
-
-
-<h3>
-
-📺 Fresh Series
-
-</h3>
-
-
-
-<div class="slider"
-id="seriesBox">
-
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- ==============================
-ADVERTISEMENT
-============================== -->
-
-
-<div class="ad-banner"
-style="
-text-align:center;
-margin:30px 0;
-">
-
-
-<script>
-
-
-function loadBannerAd(){
-
-
-atOptions={
-
-'key':'1c9ccdb756a82c4d663014a338917bd7',
-
-'format':'iframe',
-
-'height':250,
-
-'width':300,
-
-'params':{}
-
-};
-
-
-
-const s=document.createElement("script");
-
-
-s.src=
-"https://www.highperformanceformat.com/1c9ccdb756a82c4d663014a338917bd7/invoke.js";
-
-
-s.async=true;
-
-
-document.body.appendChild(s);
-
-
-}
-
-
-
-document.addEventListener(
-"DOMContentLoaded",
-()=>{
-
-
-if(
-!/Mobi|Android/i.test(navigator.userAgent)
-)
-
-loadBannerAd();
-
-
-});
-
-
-</script>
-
-
-</div>
-
-<!-- ==============================
-FREE MOVIES
-============================== -->
-
-
-<div class="section">
-
-
-<h3>
-
-🎁 Free Movies
-
-</h3>
-
-
-
-<div class="slider"
-id="freeMoviesBox">
-
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- ==============================
-FREE SERIES
-============================== -->
-
-
-<div class="section">
-
-
-<h3>
-
-🎁 Free Series
-
-</h3>
-
-
-
-<div class="slider"
-id="freeSeriesBox">
-
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-<div class="skeleton-card"></div>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-</div>
-<!-- END MAIN CONTENT -->
-
-
-
-
-
-<!-- ==============================
-WHATSAPP FLOATING BUTTON
-============================== -->
-
-
-<a href="https://wa.me/256703888884"
-class="whatsapp-float"
-target="_blank">
-
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
-
-
-</a>
-
-
-
-
-
-
-
-<!-- ==============================
-SCRIPTS START HERE
-============================== -->
+<!-- APPLICATION LOGIC -->
 <script type="module">
 
-
-import { createClient } 
+import { createClient }
 from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm";
 
-
-
-// ==============================
-// SUPABASE CONNECTION
-// ==============================
-
+/* =========================================
+   SUPABASE CONNECTION
+========================================= */
 
 const supabaseUrl =
 "https://dhkfhhybzcxdeoalcfqx.supabase.co";
 
-
 const supabaseKey =
 "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoa2ZoaHliemN4ZGVvYWxjZnF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MzQxNTEsImV4cCI6MjA4ODExMDE1MX0.jZ4NDNPJmO0Ji05TxDqCnzgLIIzKf9uCx3WrSgk2DaY";
 
-
-const supabase =
-createClient(
-supabaseUrl,
-supabaseKey
+const supabase = createClient(
+    supabaseUrl,
+    supabaseKey
 );
 
-
-// ==============================
-// MEMBERSHIP / REDIRECT HELPERS
-// ==============================
+/* =========================================
+   MEMBERSHIP HELPERS
+========================================= */
 
 function getLocalMembership(){
-    return (localStorage.getItem("membership") || "free").trim().toLowerCase();
+    return (localStorage.getItem("membership") || "free")
+        .trim()
+        .toLowerCase();
 }
 
 function getLocalExpiry(){
     return localStorage.getItem("expires_at") || "";
 }
 
-function membershipIsExpired(membership, expires){
+function membershipIsExpired(membership,expires){
     if(membership === "free") return false;
+
     if(!expires) return true;
+
     const date = new Date(expires);
-    return Number.isNaN(date.getTime()) || date <= new Date();
+
+    return Number.isNaN(date.getTime()) ||
+        date <= new Date();
 }
 
 function normalizeLocalMembership(){
+
     let membership = getLocalMembership();
     const expires = getLocalExpiry();
 
-    if(membership !== "free" && membershipIsExpired(membership, expires)){
+    if(
+        membership !== "free" &&
+        membershipIsExpired(membership,expires)
+    ){
         localStorage.setItem("membership","free");
         localStorage.setItem("package_type","");
         localStorage.setItem("expires_at","");
@@ -1364,6 +1286,7 @@ function normalizeLocalMembership(){
 }
 
 function routeByMembership(){
+
     const membership = normalizeLocalMembership();
 
     if(membership === "kibanda"){
@@ -1376,14 +1299,12 @@ function routeByMembership(){
         return true;
     }
 
-    // FREE stays on home.html
+    // FREE USERS REMAIN ON HOME PAGE.
     return false;
 }
 
-// Refresh membership before an action when possible.
-// A network failure NEVER logs the user out and NEVER sends them to auth.html.
-// The already-stored local membership/expiry remains the fallback.
 async function refreshMembershipForAction(){
+
     const localBefore = normalizeLocalMembership();
 
     if(!currentUser){
@@ -1398,70 +1319,125 @@ async function refreshMembershipForAction(){
     }
 
     try{
+
         let data = null;
         let error = null;
 
-        const authId = localStorage.getItem("auth_user_id") || "";
+        const authId =
+            localStorage.getItem("auth_user_id") || "";
 
         if(authId){
+
             const result = await supabase
                 .from("profiles")
                 .select("membership,package_type,expires_at,name,auth_user_id")
                 .eq("auth_user_id",authId)
                 .maybeSingle();
+
             data = result.data;
             error = result.error;
         }
 
-        // Keep old accounts working if they have no auth_user_id yet.
+        // Continue supporting older accounts.
         if(!data && name){
+
             const result = await supabase
                 .from("profiles")
                 .select("membership,package_type,expires_at,name,auth_user_id")
                 .eq("name",name)
                 .maybeSingle();
+
             data = result.data;
             error = result.error;
         }
 
         if(!error && data){
-            localStorage.setItem("membership", String(data.membership || "free").toLowerCase());
-            localStorage.setItem("package_type", data.package_type || "");
-            localStorage.setItem("expires_at", data.expires_at || "");
+
+            localStorage.setItem(
+                "membership",
+                String(data.membership || "free").toLowerCase()
+            );
+
+            localStorage.setItem(
+                "package_type",
+                data.package_type || ""
+            );
+
+            localStorage.setItem(
+                "expires_at",
+                data.expires_at || ""
+            );
 
             currentUser = {
                 ...currentUser,
                 ...data,
-                membership: String(data.membership || "free").toLowerCase()
+                membership:String(data.membership || "free").toLowerCase()
             };
         }
+
     }catch(error){
-        console.warn("Membership refresh failed; using local membership.", error);
+
+        console.warn(
+            "Membership refresh failed; using local membership.",
+            error
+        );
     }
 
     return normalizeLocalMembership();
 }
 
-// Page-load routing only.
-// FREE stays here. PREMIUM -> account.html. KIBANDA -> kibwatch.html.
 function checkPremiumRedirect(){
     return routeByMembership();
 }
 
-// ==============================
-// ELEMENTS
-// ==============================
-
+/* =========================================
+   PAGE ELEMENTS
+========================================= */
 
 const loginButton =
 document.getElementById("loginButton");
 
-
 const welcomeUser =
 document.getElementById("welcomeUser");
 
-// Account/create-account button: always check the latest membership before navigation.
-loginButton.addEventListener("click", async (event)=>{
+const heroSlider =
+document.getElementById("heroSlider");
+
+const heroDots =
+document.getElementById("heroDots");
+
+const trendingBox =
+document.getElementById("trendingBox");
+
+const moviesBox =
+document.getElementById("moviesBox");
+
+const seriesBox =
+document.getElementById("seriesBox");
+
+const freeMoviesBox =
+document.getElementById("freeMoviesBox");
+
+const freeSeriesBox =
+document.getElementById("freeSeriesBox");
+
+const searchBox =
+document.getElementById("searchBox");
+
+/* =========================================
+   USER DATA
+========================================= */
+
+let currentUser = null;
+let allContent = [];
+let currentFilter = "all";
+
+/* =========================================
+   LOGIN / ACCOUNT BUTTON
+========================================= */
+
+loginButton.addEventListener("click",async(event)=>{
+
     event.preventDefault();
 
     const membership = await refreshMembershipForAction();
@@ -1476,127 +1452,205 @@ loginButton.addEventListener("click", async (event)=>{
         return;
     }
 
-    // FREE/guest follows the original button destination.
+    // FREE USERS AND GUESTS KEEP THE ORIGINAL LOGIN DESTINATION.
     location.href = loginButton.href || "auth.html";
 });
 
-
-
-
-
-
-
-// ==============================
-// USER DATA
-// ==============================
-
-
-let currentUser = null;
-// ==============================
-// VERIFY ACCOUNT
-// ==============================
-
+/* =========================================
+   VERIFY ACCOUNT
+========================================= */
 
 async function verifyUser(){
 
-    // NEW AUTH: read the real Supabase Auth session first.
-    // This is what Google Sign-In creates; the old page only checked localStorage.
     let session = null;
+
     try{
-        const { data, error } = await supabase.auth.getSession();
-        if(error) console.warn("Supabase session check:", error);
+
+        const {data,error} =
+            await supabase.auth.getSession();
+
+        if(error){
+            console.warn("Supabase session check:",error);
+        }
+
         session = data?.session || null;
+
     }catch(error){
-        console.warn("Unable to read Supabase session:", error);
+
+        console.warn(
+            "Unable to read Supabase session:",
+            error
+        );
     }
 
     const authUser = session?.user || null;
-    const authId = authUser?.id || localStorage.getItem("auth_user_id") || "";
-    const authEmail = authUser?.email || localStorage.getItem("email") || "";
-    const metadata = authUser?.user_metadata || {};
+
+    const authId =
+        authUser?.id ||
+        localStorage.getItem("auth_user_id") ||
+        "";
+
+    const authEmail =
+        authUser?.email ||
+        localStorage.getItem("email") ||
+        "";
+
+    const metadata =
+        authUser?.user_metadata || {};
+
     const metadataName =
         metadata.full_name ||
         metadata.name ||
         metadata.display_name ||
         (authEmail ? authEmail.split("@")[0] : "");
 
-    // Existing users still have the old localStorage identity.
-    const localName = localStorage.getItem("name") || "";
+    const localName =
+        localStorage.getItem("name") || "";
 
-    // If Google/Supabase is signed in, persist enough identity locally so the
-    // older Busanso page logic can continue working without forcing a logout.
     if(authUser){
+
         localStorage.setItem("loggedIn","true");
         localStorage.setItem("auth_user_id",authUser.id);
-        if(authEmail) localStorage.setItem("email",authEmail);
+
+        if(authEmail){
+            localStorage.setItem("email",authEmail);
+        }
+
         if(!localName && metadataName){
             localStorage.setItem("name",metadataName);
         }
     }
 
-    const name = localStorage.getItem("name") || metadataName;
+    const name =
+        localStorage.getItem("name") || metadataName;
 
-    // 1. Preferred path: match a Google Auth user to profiles.auth_user_id.
+    // GOOGLE AUTH PROFILE LOOKUP.
     if(authId){
+
         try{
-            const {data,error}=await supabase
+
+            const {data,error} = await supabase
                 .from("profiles")
                 .select("*")
                 .eq("auth_user_id",authId)
                 .maybeSingle();
 
             if(!error && data){
-                localStorage.setItem("name", data.name || name || metadataName || "User");
+
+                localStorage.setItem(
+                    "name",
+                    data.name || name || metadataName || "User"
+                );
+
                 localStorage.setItem("loggedIn","true");
                 localStorage.setItem("auth_user_id",authId);
-                localStorage.setItem("membership",String(data.membership || "free").toLowerCase());
-                localStorage.setItem("package_type",data.package_type || "");
-                localStorage.setItem("expires_at",data.expires_at || "");
-                currentUser={...data, auth_user_id:authId, email:authEmail};
+
+                localStorage.setItem(
+                    "membership",
+                    String(data.membership || "free").toLowerCase()
+                );
+
+                localStorage.setItem(
+                    "package_type",
+                    data.package_type || ""
+                );
+
+                localStorage.setItem(
+                    "expires_at",
+                    data.expires_at || ""
+                );
+
+                currentUser = {
+                    ...data,
+                    auth_user_id:authId,
+                    email:authEmail
+                };
+
                 showLoggedUser(currentUser);
+
                 return currentUser;
             }
+
         }catch(error){
-            console.warn("auth_user_id profile lookup failed:",error);
+
+            console.warn(
+                "auth_user_id profile lookup failed:",
+                error
+            );
         }
     }
 
-    // 2. Legacy path: existing localStorage users are still supported.
+    // LEGACY PROFILE LOOKUP.
     if(name){
+
         try{
-            const {data,error}=await supabase
+
+            const {data,error} = await supabase
                 .from("profiles")
                 .select("*")
                 .eq("name",name)
                 .maybeSingle();
 
             if(!error && data){
-                localStorage.setItem("name",data.name || name);
+
+                localStorage.setItem(
+                    "name",
+                    data.name || name
+                );
+
                 localStorage.setItem("loggedIn","true");
-                localStorage.setItem("membership",String(data.membership || "free").toLowerCase());
-                localStorage.setItem("package_type",data.package_type || "");
-                localStorage.setItem("expires_at",data.expires_at || "");
-                if(authId) localStorage.setItem("auth_user_id",authId);
-                currentUser={...data, auth_user_id:authId || data.auth_user_id || "", email:authEmail};
+
+                localStorage.setItem(
+                    "membership",
+                    String(data.membership || "free").toLowerCase()
+                );
+
+                localStorage.setItem(
+                    "package_type",
+                    data.package_type || ""
+                );
+
+                localStorage.setItem(
+                    "expires_at",
+                    data.expires_at || ""
+                );
+
+                if(authId){
+                    localStorage.setItem("auth_user_id",authId);
+                }
+
+                currentUser = {
+                    ...data,
+                    auth_user_id:authId || data.auth_user_id || "",
+                    email:authEmail
+                };
+
                 showLoggedUser(currentUser);
+
                 return currentUser;
             }
+
         }catch(error){
-            console.warn("Legacy profile lookup failed:",error);
+
+            console.warn(
+                "Legacy profile lookup failed:",
+                error
+            );
         }
     }
 
-    // 3. A brand-new Google user may not have a profiles row yet.
-    // They are still a real authenticated user; treat them as FREE until a
-    // profile/membership is linked. Do not falsely grant premium access.
+    // AUTHENTICATED USER WITHOUT A PROFILE ROW.
     if(authUser){
+
         const guestName = name || "BUSANSO USER";
+
         localStorage.setItem("name",guestName);
         localStorage.setItem("loggedIn","true");
         localStorage.setItem("membership","free");
         localStorage.setItem("package_type","");
         localStorage.setItem("expires_at","");
-        currentUser={
+
+        currentUser = {
             id:authUser.id,
             auth_user_id:authUser.id,
             email:authEmail,
@@ -1605,109 +1659,95 @@ async function verifyUser(){
             package_type:"",
             expires_at:""
         };
+
         showLoggedUser(currentUser);
+
         return currentUser;
     }
 
-    // 4. No Auth session and no legacy identity = guest.
+    // GUEST.
     if(!name){
+
         showGuest();
+
         return null;
     }
 
-    currentUser={
+    currentUser = {
         name,
         membership:normalizeLocalMembership(),
         package_type:localStorage.getItem("package_type") || "",
         expires_at:localStorage.getItem("expires_at") || ""
     };
+
     showLoggedUser(currentUser);
+
     return currentUser;
 }
 
-// Keep the page synchronized if Google/Supabase changes the session.
-supabase.auth.onAuthStateChange((event, session)=>{
+/* =========================================
+   AUTH STATE CHANGES
+========================================= */
+
+supabase.auth.onAuthStateChange((event,session)=>{
+
     if(event === "SIGNED_IN" && session?.user){
-        setTimeout(()=>verifyUser(),0);
+
+        setTimeout(()=>{
+            verifyUser();
+        },0);
     }
+
     if(event === "SIGNED_OUT"){
-        currentUser=null;
+
+        currentUser = null;
+
         localStorage.removeItem("loggedIn");
         localStorage.removeItem("auth_user_id");
         localStorage.removeItem("email");
+
         showGuest();
     }
 });
 
-
-// ==============================
-// GUEST VIEW
-// ==============================
-
+/* =========================================
+   GUEST VIEW
+========================================= */
 
 function showGuest(){
 
+    loginButton.innerHTML = "🔐 LOGIN";
+    loginButton.href = "auth.html";
 
-loginButton.innerHTML =
-"📝 CREATE ACCOUNT";
-
-
-loginButton.href =
-"auth.html";
-
-
-welcomeUser.innerHTML =
-"";
-
-
+    welcomeUser.innerHTML = "";
 }
 
-
-
-
-
-
-// ==============================
-// LOGGED IN VIEW
-// ==============================
-
+/* =========================================
+   LOGGED-IN VIEW
+========================================= */
 
 function showLoggedUser(user){
 
-loginButton.innerHTML =
-"👤 ACCOUNT";
+    loginButton.innerHTML = "👤 My Account";
+    loginButton.href = "account.html";
 
+    const name = String(user.name || "USER");
 
-loginButton.href =
-"account.html";
-
-
-welcomeUser.innerHTML =
-
-`
-Welcome back 
-<b>${user.name.toUpperCase()}</b>
-`;
-
+    welcomeUser.textContent =
+        "Welcome back " + name.toUpperCase();
 }
 
-
-
-
-
-
-
-
-
-// ==============================
-// PREMIUM CHECK
-// ==============================
-
+/* =========================================
+   CONTENT ACCESS
+========================================= */
 
 function hasAccess(user){
+
     if(!user) return false;
 
-    const membership = String(user.membership || "free").toLowerCase();
+    const membership =
+        String(user.membership || "free").toLowerCase();
+
     const expires = user.expires_at || "";
 
     if(membership === "free") return true;
@@ -1715,7 +1755,7 @@ function hasAccess(user){
     if(
         (membership === "premium" || membership === "kibanda") &&
         expires &&
-        !membershipIsExpired(membership, expires)
+        !membershipIsExpired(membership,expires)
     ){
         return true;
     }
@@ -1723,1019 +1763,629 @@ function hasAccess(user){
     return false;
 }
 
-// ==============================
-// CONTENT ACCESS CONTROL
-// ==============================
-
-
 async function openContent(item,page){
 
-    // FREE cards are open to ANY visitor/user.
-    // Do not force free-card clicks through auth or membership redirects.
+    // FREE CONTENT IS AVAILABLE TO EVERY VISITOR.
     const premium =
-        item.type==="premium" ||
-        item.type===true;
+        item.type === "premium" ||
+        item.type === true;
 
     if(!premium){
+
         location.href =
-            page==="movie"
-            ? `movie.html?id=${item.id}`
-            : `serie.html?id=${item.id}`;
+            page === "movie"
+            ? `movie.html?id=${encodeURIComponent(item.id)}`
+            : `serie.html?id=${encodeURIComponent(item.id)}`;
+
         return;
     }
 
-    // Premium-card click: refresh membership first so a recent upgrade/expiry
-    // is recognized before deciding what to do.
+    // REFRESH MEMBERSHIP BEFORE PREMIUM CONTENT ACTIONS.
     const membership = await refreshMembershipForAction();
 
-    // KIBANDA users are routed to their own area.
     if(membership === "kibanda"){
         location.replace("kibwatch.html");
         return;
     }
 
-    // PREMIUM user clicking premium content goes to ACCOUNT.
     if(membership === "premium"){
         location.replace("account.html");
         return;
     }
 
-    // Expired premium/kibanda is normalized to FREE above.
-    // FREE users need a package to access premium content.
-    location.href="packages.html";
+    // FREE USERS NEED A PACKAGE FOR PREMIUM CONTENT.
+    location.href = "packages.html";
 }
 
-// ==============================
-// CONTENT ELEMENTS
-// ==============================
+/* =========================================
+   SAFE IMAGE AND CARD CREATION
+========================================= */
 
+function setImageFallback(img){
 
-const heroSlider =
-document.getElementById("heroSlider");
+    img.addEventListener("error",()=>{
 
+        img.style.opacity = "0";
 
-const heroDots =
-document.getElementById("heroDots");
-
-
-const trendingBox =
-document.getElementById("trendingBox");
-
-
-const moviesBox =
-document.getElementById("moviesBox");
-
-
-const seriesBox =
-document.getElementById("seriesBox");
-
-
-const freeMoviesBox =
-document.getElementById("freeMoviesBox");
-
-
-const freeSeriesBox =
-document.getElementById("freeSeriesBox");
-
-
-const searchBox =
-document.getElementById("searchBox");
-
-
-let allContent=[];
-
-let currentFilter="all";
-
-
-
-
-// ==============================
-// CREATE CONTENT CARD
-// ==============================
-
+    },{once:true});
+}
 
 function createCard(item,page){
 
+    const card = document.createElement("div");
+    card.className = "card";
 
+    const link = document.createElement("a");
 
-const card =
-document.createElement("div");
+    const detailPage =
+        page === "movie"
+        ? "movie.html"
+        : "serie.html";
 
+    link.href =
+        `${detailPage}?id=${encodeURIComponent(item.id)}`;
 
-card.className =
-"card";
+    link.className = "card-link";
 
+    link.setAttribute(
+        "aria-label",
+        `View ${item.title || "title"} on BUSANSO Nation`
+    );
 
+    const poster = document.createElement("div");
+    poster.className = "poster";
 
-card.innerHTML = `
+    const img = document.createElement("img");
 
-<div class="poster">
+    img.alt = item.title || "BUSANSO title";
+    img.loading = "lazy";
+    img.decoding = "async";
 
-<img src="${item.poster || ''}"
-loading="lazy">
+    if(item.poster){
+        img.src = item.poster;
+    }
 
-</div>
+    setImageFallback(img);
 
+    poster.appendChild(img);
 
-<div class="card-title">
+    const title = document.createElement("div");
+    title.className = "card-title";
+    title.textContent = item.title || "Untitled";
 
-${item.title}
+    link.appendChild(poster);
+    link.appendChild(title);
 
-</div>
+    link.addEventListener("click",event=>{
 
-`;
-card.querySelector(".poster").onclick=()=>{
-openContent(item,page);
-};
+        event.preventDefault();
 
+        openContent(item,page);
+    });
 
+    card.appendChild(link);
 
-return card;
-
-
+    return card;
 }
 
-
-
-
-
-
-
-
-
-// ==============================
-// CREATE HERO
-// ==============================
-
+/* =========================================
+   HERO CREATION
+========================================= */
 
 function createHero(item,page){
 
+    const hero = document.createElement("a");
 
-const hero =
-document.createElement("div");
+    hero.className = "hero-poster";
 
+    hero.href =
+        `${page === "movie" ? "movie.html" : "serie.html"}?id=${encodeURIComponent(item.id)}`;
 
-hero.className="hero-poster";
+    const img = document.createElement("img");
 
+    img.alt = item.title || "BUSANSO featured title";
+    img.loading = "eager";
+    img.decoding = "async";
 
-hero.innerHTML=`
+    img.src = item.horizontal_poster || item.poster || "";
 
-<img src="${item.horizontal_poster || item.poster}"
-loading="lazy">
+    setImageFallback(img);
 
+    const overlay = document.createElement("div");
+    overlay.className = "hero-overlay";
 
-<div class="hero-overlay">
+    const copy = document.createElement("div");
+    copy.className = "hero-copy";
 
-<div>
+    const eyebrow = document.createElement("div");
+    eyebrow.className = "hero-eyebrow";
+    eyebrow.textContent = "BUSANSO FEATURED";
 
-<div class="hero-title">
+    const title = document.createElement("div");
+    title.className = "hero-title";
+    title.textContent = item.title || "BUSANSO Nation";
 
-${item.title}
+    const description = document.createElement("div");
+    description.className = "hero-description";
+    description.textContent =
+        item.synopsis ||
+        "Discover entertainment on BUSANSO Nation with King VJ The Busanso Master.";
 
-</div>
+    copy.appendChild(eyebrow);
+    copy.appendChild(title);
+    copy.appendChild(description);
 
+    overlay.appendChild(copy);
 
-</div>
+    hero.appendChild(img);
+    hero.appendChild(overlay);
 
-</div>
+    hero.addEventListener("click",event=>{
 
-`;
+        event.preventDefault();
 
+        openContent(item,page);
+    });
 
-
-hero.onclick=()=>{
-
-openContent(
-item,
-page
-);
-
-};
-
-
-return hero;
-
-
+    return hero;
 }
 
+/* =========================================
+   EMPTY SECTION MESSAGE
+========================================= */
 
+function showEmpty(box,message){
 
+    if(box.children.length === 0){
 
-// ==============================
-// FETCH CONTENT
-// ==============================
+        const empty = document.createElement("div");
 
+        empty.className = "empty-message";
+        empty.textContent = message;
+
+        box.appendChild(empty);
+    }
+}
+
+/* =========================================
+   FETCH MOVIES AND SERIES
+========================================= */
 
 async function fetchContent(){
 
+    heroSlider.innerHTML = "";
+    heroDots.innerHTML = "";
 
+    trendingBox.innerHTML = "";
+    moviesBox.innerHTML = "";
+    seriesBox.innerHTML = "";
 
-heroSlider.innerHTML="";
+    freeMoviesBox.innerHTML = "";
+    freeSeriesBox.innerHTML = "";
 
-heroDots.innerHTML="";
+    let trendingItems = [];
 
+    allContent = [];
 
-trendingBox.innerHTML="";
+    /* MOVIES */
 
-moviesBox.innerHTML="";
-
-seriesBox.innerHTML="";
-
-freeMoviesBox.innerHTML="";
-
-freeSeriesBox.innerHTML="";
-
-
-
-
-
-let trendingItems=[];
-
-allContent=[];
-
-
-
-
-
-// ==============================
-// MOVIES
-// ==============================
-
-
-let movies = [];
-let movieError = null;
-try {
-    const result = await supabase
+    const {
+        data:movies,
+        error:movieError
+    } = await supabase
         .from("movies")
         .select("*")
-        .order("created_at", {ascending:false});
-    movies = result.data || [];
-    movieError = result.error || null;
-} catch (err) {
-    movieError = err;
-}
+        .order("created_at",{ascending:false});
 
-if(movieError){
-    console.error("Movies fetch failed:", movieError);
-}
+    if(movieError){
+        console.error("Movies fetch error:",movieError);
+    }
 
+    if(movies){
 
+        movies.forEach(movie=>{
 
+            moviesBox.appendChild(
+                createCard(movie,"movie")
+            );
 
+            trendingItems.push({
+                ...movie,
+                kind:"movie"
+            });
 
-if(movies && movies.length){
+            allContent.push({
+                ...movie,
+                kind:"movie"
+            });
 
+            if(movie.type !== "premium"){
 
-movies.forEach(movie=>{
+                freeMoviesBox.appendChild(
+                    createCard(movie,"movie")
+                );
+            }
+        });
+    }
 
+    /* SERIES */
 
-
-moviesBox.appendChild(
-
-createCard(
-movie,
-"movie"
-)
-
-);
-
-
-
-trendingItems.push({
-
-...movie,
-
-kind:"movie"
-
-});
-
-
-allContent.push({
-
-...movie,
-
-kind:"movie"
-
-});
-
-
-if(
-movie.type !== "premium"
-){
-
-
-freeMoviesBox.appendChild(
-
-createCard(
-movie,
-"movie"
-)
-
-);
-
-
-}
-
-
-
-});
-
-
-}
-
-
-
-
-
-
-
-
-
-// ==============================
-// SERIES
-// ==============================
-
-
-let series = [];
-let seriesError = null;
-try {
-    const result = await supabase
+    const {
+        data:series,
+        error:seriesError
+    } = await supabase
         .from("series")
         .select("*")
-        .order("created_at", {ascending:false});
-    series = result.data || [];
-    seriesError = result.error || null;
-} catch (err) {
-    seriesError = err;
+        .order("created_at",{ascending:false});
+
+    if(seriesError){
+        console.error("Series fetch error:",seriesError);
+    }
+
+    if(series){
+
+        series.forEach(show=>{
+
+            seriesBox.appendChild(
+                createCard(show,"series")
+            );
+
+            trendingItems.push({
+                ...show,
+                kind:"series"
+            });
+
+            allContent.push({
+                ...show,
+                kind:"series"
+            });
+
+            if(show.type !== "premium"){
+
+                freeSeriesBox.appendChild(
+                    createCard(show,"series")
+                );
+            }
+        });
+    }
+
+    /* HERO SLIDES */
+
+    const heroItems = [...trendingItems]
+        .sort((a,b)=>
+            new Date(b.created_at) - new Date(a.created_at)
+        )
+        .slice(0,8);
+
+    heroItems.forEach((item,index)=>{
+
+        heroSlider.appendChild(
+            createHero(item,item.kind)
+        );
+
+        const dot = document.createElement("button");
+
+        dot.type = "button";
+        dot.className = "hero-dot";
+
+        dot.setAttribute(
+            "aria-label",
+            `Show featured item ${index+1}`
+        );
+
+        if(index === 0){
+            dot.classList.add("active");
+        }
+
+        heroDots.appendChild(dot);
+    });
+
+    /* TRENDING TOP 10 */
+
+    trendingItems
+        .sort((a,b)=>
+            (Number(b.views) || 0) -
+            (Number(a.views) || 0)
+        )
+        .slice(0,10)
+        .forEach(item=>{
+
+            trendingBox.appendChild(
+                createCard(item,item.kind)
+            );
+        });
+
+    showEmpty(trendingBox,"No trending titles available yet.");
+    showEmpty(moviesBox,"No movies available right now.");
+    showEmpty(seriesBox,"No series available right now.");
+    showEmpty(freeMoviesBox,"No free movies available right now.");
+    showEmpty(freeSeriesBox,"No free series available right now.");
 }
 
-if(seriesError){
-    console.error("Series fetch failed:", seriesError);
-}
-
-
-
-
-
-if(series && series.length){
-
-
-series.forEach(show=>{
-
-
-
-seriesBox.appendChild(
-
-createCard(
-show,
-"series"
-)
-
-);
-
-
-
-trendingItems.push({
-
-...show,
-
-kind:"series"
-
-});
-
-
-allContent.push({
-
-...show,
-
-kind:"series"
-
-});
-
-
-if(
-show.type !== "premium"
-){
-
-
-freeSeriesBox.appendChild(
-
-createCard(
-show,
-"series"
-)
-
-);
-
-
-}
-
-
-
-});
-
-
-}
-
-
-
-
-
-
-
-
-
-// ==============================
-// HERO CONTENT
-// ==============================
-
-
-let heroItems =
-
-[...trendingItems]
-
-.sort(
-
-(a,b)=>
-
-new Date(b.created_at)
-
--
-
-new Date(a.created_at)
-
-)
-
-.slice(0,8);
-
-
-
-
-
-
-
-heroItems.forEach(
-(item,index)=>{
-
-
-heroSlider.appendChild(
-
-createHero(
-item,
-item.kind
-)
-
-);
-
-
-
-
-const dot =
-document.createElement("div");
-
-
-dot.className =
-"hero-dot";
-
-
-
-if(index===0)
-
-dot.classList.add(
-"active"
-);
-
-
-
-heroDots.appendChild(dot);
-
-
-
-}
-
-);
-
-
-
-
-
-
-
-
-
-
-// ==============================
-// TRENDING TOP 10
-// ==============================
-
-
-trendingItems
-
-.sort(
-
-(a,b)=>
-
-(b.views || 0)
-
--
-
-(a.views || 0)
-
-)
-
-
-.slice(0,10)
-
-.forEach(item=>{
-
-
-trendingBox.appendChild(
-
-createCard(
-item,
-item.kind
-)
-
-);
-
-
-});
-
-
-
-
-
-}
-
-
-
-
+/* =========================================
+   FILTER CONTENT
+========================================= */
 
 function applyFilter(type){
 
+    currentFilter = type;
 
-currentFilter=type;
+    const sections = [
+        trendingBox,
+        moviesBox,
+        seriesBox,
+        freeMoviesBox,
+        freeSeriesBox
+    ];
 
+    sections.forEach(section=>{
+        section.innerHTML = "";
+    });
 
+    allContent.forEach(item=>{
 
-const sections=[
+        if(type !== "all" && item.kind !== type){
+            return;
+        }
 
-trendingBox,
+        if(item.kind === "movie"){
 
-moviesBox,
+            moviesBox.appendChild(
+                createCard(item,"movie")
+            );
 
-seriesBox,
+            if(item.type !== "premium"){
+                freeMoviesBox.appendChild(
+                    createCard(item,"movie")
+                );
+            }
+        }
 
-freeMoviesBox,
+        if(item.kind === "series"){
 
-freeSeriesBox
+            seriesBox.appendChild(
+                createCard(item,"series")
+            );
 
-];
+            if(item.type !== "premium"){
+                freeSeriesBox.appendChild(
+                    createCard(item,"series")
+                );
+            }
+        }
+    });
 
+    allContent
+        .filter(item=>
+            type === "all" || item.kind === type
+        )
+        .sort((a,b)=>
+            (Number(b.views) || 0) -
+            (Number(a.views) || 0)
+        )
+        .slice(0,10)
+        .forEach(item=>{
 
-sections.forEach(section=>{
-
-section.innerHTML="";
-
-});
-
-
-
-
-allContent.forEach(item=>{
-
-
-if(
-type!=="all" &&
-item.kind!==type
-)
-
-return;
-
-
-
-const card=createCard(
-item,
-item.kind
-);
-
-
-
-if(item.kind==="movie"){
-
-
-moviesBox.appendChild(
-card.cloneNode(true)
-);
-
-
-
+            trendingBox.appendChild(
+                createCard(item,item.kind)
+            );
+        });
 }
 
-
-
-if(item.kind==="series"){
-
-
-seriesBox.appendChild(
-card.cloneNode(true)
-);
-
-
-}
-
-
-
-});
-
-
-
-
-// rebuild trending
-
-allContent
-
-.filter(item=>
-
-type==="all" ||
-
-item.kind===type
-
-)
-
-.sort(
-
-(a,b)=>
-
-(b.views||0)-(a.views||0)
-
-)
-
-.slice(0,10)
-
-.forEach(item=>{
-
-
-trendingBox.appendChild(
-
-createCard(
-item,
-item.kind
-)
-
-);
-
-
-});
-
-
-
-
-}
-
+/* =========================================
+   PAGE STARTUP
+========================================= */
 
 (async()=>{
 
-    // Use local membership immediately, then refresh from Supabase if available.
-    // Network failure does not send the user to auth.html.
+    // Use local membership immediately.
+    // A FREE user remains on this home page.
+
     const redirected = checkPremiumRedirect();
 
     if(!redirected){
+
         await verifyUser();
 
-        // verifyUser may have refreshed membership from Supabase.
-        // Re-check after the refresh so an upgraded/expired account is routed.
-        const redirectedAfterVerify = checkPremiumRedirect();
+        // Check again after profile verification.
+        const redirectedAfterVerify =
+            checkPremiumRedirect();
 
         if(!redirectedAfterVerify){
-            fetchContent().catch(err=>{
-                console.error("Content loading failed:", err);
-                [trendingBox,moviesBox,seriesBox,freeMoviesBox,freeSeriesBox].forEach(box=>{
-                    if(box && !box.children.length){
-                        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:20px;color:#94a3b8;font-size:13px;">Content could not be loaded right now. Please refresh.</div>';
-                    }
-                });
-            });
+
+            await fetchContent();
         }
     }
 
 })();
 
-searchBox.onclick=async()=>{
+/* =========================================
+   SEARCH
+========================================= */
+
+searchBox.onclick = async()=>{
+
     await refreshMembershipForAction();
 
+    // Preserve original guest search login requirement.
     if(!currentUser){
-        // Preserve the existing search/auth behavior for guests.
-        location.href="auth.html";
+        location.href = "auth.html";
     }
 };
 
+searchBox.oninput = async function(){
 
+    await refreshMembershipForAction();
 
-searchBox.oninput=async function(){
+    if(!currentUser){
 
-await refreshMembershipForAction();
+        this.value = "";
 
-if(!currentUser){
+        location.href = "auth.html";
 
-this.value="";
+        return;
+    }
 
-location.href="auth.html";
+    const value =
+        this.value.trim().toLowerCase();
 
-return;
+    moviesBox.innerHTML = "";
+    seriesBox.innerHTML = "";
 
-}
+    if(!value){
 
+        await fetchContent();
 
+        return;
+    }
 
-const value =
-this.value.toLowerCase();
+    allContent
+        .filter(item=>
+            String(item.title || "")
+                .toLowerCase()
+                .includes(value)
+        )
+        .forEach(item=>{
 
+            if(item.kind === "movie"){
 
+                moviesBox.appendChild(
+                    createCard(item,"movie")
+                );
+            }
 
-moviesBox.innerHTML="";
+            if(item.kind === "series"){
 
-seriesBox.innerHTML="";
+                seriesBox.appendChild(
+                    createCard(item,"series")
+                );
+            }
+        });
 
-
-
-allContent
-
-.filter(item=>
-
-item.title
-.toLowerCase()
-.includes(value)
-
-)
-
-.forEach(item=>{
-
-
-if(item.kind==="movie"){
-
-
-moviesBox.appendChild(
-
-createCard(
-item,
-"movie"
-)
-
-);
-
-
-}
-
-
-
-if(item.kind==="series"){
-
-
-seriesBox.appendChild(
-
-createCard(
-item,
-"series"
-)
-
-);
-
-
-}
-
-
-
-});
-
-
-
+    showEmpty(moviesBox,"No matching movies found.");
+    showEmpty(seriesBox,"No matching series found.");
 };
 
-
-
-
-// ==============================
-// HERO AUTO SLIDER (NO PAGE SCROLL)
-// ==============================
+/* =========================================
+   HERO AUTO SLIDER
+========================================= */
 
 let currentHero = 0;
 
-
 setInterval(()=>{
 
+    const heroes =
+        document.querySelectorAll(".hero-poster");
 
-const heroes =
-document.querySelectorAll(".hero-poster");
+    const dots =
+        document.querySelectorAll(".hero-dot");
 
+    if(!heroes.length) return;
 
-const dots =
-document.querySelectorAll(".hero-dot");
+    currentHero++;
 
+    if(currentHero >= heroes.length){
+        currentHero = 0;
+    }
 
-if(!heroes.length) return;
+    heroSlider.scrollTo({
+        left:heroSlider.clientWidth * currentHero,
+        behavior:"smooth"
+    });
 
+    dots.forEach(dot=>{
+        dot.classList.remove("active");
+    });
 
-
-currentHero++;
-
-
-if(currentHero >= heroes.length){
-currentHero = 0;
-}
-
-
-
-// ONLY MOVE HERO CONTAINER
-heroSlider.scrollTo({
-
-left:
-heroSlider.clientWidth * currentHero,
-
-behavior:"smooth"
-
-});
-
-
-
-dots.forEach(dot=>{
-dot.classList.remove("active");
-});
-
-
-if(dots[currentHero]){
-dots[currentHero].classList.add("active");
-}
-
-
+    if(dots[currentHero]){
+        dots[currentHero].classList.add("active");
+    }
 
 },6000);
 
+/* =========================================
+   HERO DOT CLICK
+========================================= */
 
+heroDots.onclick = event=>{
 
+    const dot = event.target.closest(".hero-dot");
 
+    if(!dot) return;
 
+    const dots = [
+        ...document.querySelectorAll(".hero-dot")
+    ];
 
+    currentHero = dots.indexOf(dot);
 
+    heroSlider.scrollTo({
+        left:heroSlider.clientWidth * currentHero,
+        behavior:"smooth"
+    });
 
+    dots.forEach(item=>{
+        item.classList.remove("active");
+    });
 
-// ==============================
-// HERO DOT CLICK
-// ==============================
-
-
-heroDots.onclick=(e)=>{
-
-
-if(
-!e.target.classList.contains(
-"hero-dot"
-)
-
-)
-
-return;
-
-
-
-
-
-const dots =
-[
-...document.querySelectorAll(".hero-dot")
-];
-
-
-
-currentHero =
-dots.indexOf(
-e.target
-);
-
-
-
-document
-.querySelectorAll(".hero-poster")
-[currentHero]
-
-.scrollIntoView({
-
-behavior:"smooth",
-
-inline:"center",
-
-block:"nearest"
-
-});
-
-
-
-
-dots.forEach(dot=>{
-
-dot.classList.remove(
-"active"
-);
-
-});
-
-
-
-e.target.classList.add(
-"active"
-);
-
-
-
+    dot.classList.add("active");
 };
-
 
 </script>
 
-
-
-
-
-
-
-<!-- ==============================
-ONESIGNAL
-============================== -->
-
-
+<!-- ONESIGNAL + CUSTOM MESSAGE -->
 <script>
-
 
 window.OneSignalDeferred =
 window.OneSignalDeferred || [];
 
-
-
 OneSignalDeferred.push(
 async function(OneSignal){
 
+    await OneSignal.init({
 
-await OneSignal.init({
+        appId:"cc8dfd2b-74bf-43a9-8cd0-2915cf1bc629",
 
-appId:
-"cc8dfd2b-74bf-43a9-8cd0-2915cf1bc629",
+        notifyButton:{
+            enable:true
+        }
 
-
-notifyButton:{
-
-enable:true
-
-}
-
+    });
 
 });
-
-
-});
-
-
-// ==============================
-// CUSTOM MESSAGE POPUP
-// ==============================
 
 window.showMessage = function(title,text){
 
-document.getElementById("messageTitle").innerHTML = title;
+    document.getElementById("messageTitle").textContent = title;
 
-document.getElementById("messageText").innerHTML = text;
+    document.getElementById("messageText").textContent = text;
 
-document.getElementById("messageModal").style.display="flex";
-
+    document.getElementById("messageModal").style.display = "flex";
 };
 
+window.closeMessage = function(){
 
-
-window.closeMessage=function(){
-
-document.getElementById("messageModal").style.display="none";
-
+    document.getElementById("messageModal").style.display = "none";
 };
+
 </script>
 
+<!-- CLOUDFLARE ANALYTICS -->
+<script
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495"
+    integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1,"spa":2}'
+    crossorigin="anonymous">
+</script>
 
-
-<div id="messageModal" class="notification-modal">
-
-<div class="notification-box">
-
-<div id="messageTitle" class="notification-title"></div>
-
-<div id="messageText" class="notification-message"></div>
-
-<button 
-onclick="closeMessage()"
-class="notification-close">
-OK
-</button>
-
-</div>
-
-</div>
+<script
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+    data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1,"spa":2}'
+    crossorigin="anonymous">
+</script>
 
 </body>
 </html>
