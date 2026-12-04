@@ -3,734 +3,1419 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>BUSANSO SERIES by King VJ</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d16">
 
-<script type="module">
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+<title>BUSANSO SERIES | King VJ</title>
+<meta name="description" content="Watch Luganda translated series on BUSANSO Nation by King VJ.">
 
-const supabase = createClient(
-    'https://dhkfhhybzcxdeoalcfqx.supabase.co',
-    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJIUzI1NiIsInR5cCI6IkpXVCJ9'
-);
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-/* ORIGINAL PAGE STYLES */
-body{
+:root{
+    --bg:#080d16;
+    --surface:#101827;
+    --surface2:#151f30;
+    --surface3:#1c2940;
+    --gold:#e8bd69;
+    --gold2:#f8d995;
+    --text:#f7f8fb;
+    --muted:#8996aa;
+    --border:rgba(255,255,255,.08);
+    --radius:18px;
+}
+
+*{
     margin:0;
-    font-family:Arial,sans-serif;
-    background:#0b1020;
-    color:#f4f7ff;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:20px;
+}
+
+body{
+    background:
+        radial-gradient(ellipse at 50% -15%,rgba(207,157,73,.12),transparent 45%),
+        var(--bg);
+    color:var(--text);
+    font-family:Inter,Arial,sans-serif;
+    min-height:100vh;
+}
+
+button{font-family:inherit}
+
+button:disabled{
+    opacity:.4;
+    cursor:not-allowed;
+}
+
+.topbar{
+    width:100%;
+    min-height:76px;
+    padding:12px 5%;
     display:flex;
-    flex-direction:column;
     align-items:center;
-    padding:12px;
+    justify-content:space-between;
+    gap:15px;
+    border-bottom:1px solid var(--border);
+    background:rgba(8,13,22,.94);
+    position:relative;
+    z-index:5;
 }
 
 .logo{
-    text-align:center;
-    margin-bottom:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
 }
 
 .logo img{
-    max-height:50px;
+    height:43px;
+    width:auto;
+    object-fit:contain;
 }
 
-.player{
-    width:100%;
-    max-width:960px;
-    aspect-ratio:16/9;
-    margin:auto;
-    border-radius:12px;
-    overflow:hidden;
-    background:#000;
+.brand{
+    font-size:14px;
+    font-weight:900;
+    letter-spacing:2px;
 }
 
-.player iframe{
-    width:100%;
-    height:100%;
-    border:none;
-    border-radius:12px;
-}
-
-.player-nav{
-    display:flex;
-    gap:6px;
-    margin:12px 0;
-    justify-content:center;
-    flex-wrap:wrap;
-    width:100%;
-    max-width:960px;
-}
-
-.player-nav button{
-    flex:1 1 45%;
-    padding:14px;
-    font-size:16px;
-    border:none;
-    border-radius:12px;
-    font-weight:bold;
-    cursor:pointer;
-}
-
-#prevBtn,
-#nextBtn{
-    background:#202a44;
-    color:#fff;
-    box-shadow:none;
-    border:1px solid #34466f;
-}
-
-#downloadBtn{
-    display:none;
-    width:100%;
-    max-width:960px;
-    padding:12px;
-    font-size:15px;
-    background:#26324f;
-    color:#dbe7ff;
-    border:1px solid #3d5485;
-    border-radius:10px;
-    font-weight:bold;
-    cursor:pointer;
-    margin-top:10px;
-    box-shadow:none;
-    transition:.2s;
-}
-
-#downloadBtn:hover{
-    background:#304064;
-    transform:none;
-    box-shadow:0 4px 12px rgba(0,0,0,.25);
-}
-
-#downloadBtn:disabled{
-    opacity:.65;
-    cursor:wait;
-}
-
-#downloadProgress{
-    width:100%;
-    max-width:960px;
-    height:8px;
-    background:#222;
-    border-radius:10px;
-    overflow:hidden;
-    margin-top:8px;
-    display:none;
-}
-
-#downloadBar{
-    height:100%;
-    width:0%;
-    background:#6f8cff;
-    transition:width 0.3s;
-}
-
-#progressText{
-    font-size:13px;
-    color:#aaa;
+.brand small{
+    display:block;
+    color:var(--gold);
+    font-size:9px;
+    letter-spacing:2px;
     margin-top:4px;
-    display:none;
 }
 
-.details{
-    max-width:960px;
+.back-btn{
+    background:var(--surface2);
+    color:white;
+    border:1px solid var(--border);
+    padding:10px 17px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.back-btn:hover{border-color:var(--gold)}
+
+.page{
     width:100%;
-    background:#151d31;
-    border:1px solid #263556;
-    border-radius:12px;
-    padding:16px;
-    margin-bottom:16px;
+    max-width:1250px;
+    margin:auto;
+    padding:25px 20px 65px;
 }
 
-.details h1{
-    margin:0 0 8px 0;
-    font-size:1.6rem;
+.series-heading{margin-bottom:22px}
+
+.series-heading h1{
+    font-size:clamp(23px,4vw,36px);
+    font-weight:900;
+    letter-spacing:-1px;
+    line-height:1.2;
+    margin-bottom:10px;
+}
+
+#meta{
+    color:var(--gold);
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+#synopsis{
+    color:#aab4c5;
+    line-height:1.8;
+    font-size:13px;
+    max-width:850px;
+    margin-top:13px;
+}
+
+.cast{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:14px;
 }
 
 .cast span{
-    display:inline-block;
-    margin:4px;
-    padding:6px 12px;
-    border-radius:20px;
-    background:#222;
-    font-size:13px;
+    padding:7px 12px;
+    border:1px solid var(--border);
+    background:var(--surface);
+    color:#c7d0de;
+    border-radius:30px;
+    font-size:11px;
 }
 
-#episodesBtn{
+.player-section{
+    margin-top:25px;
+    scroll-margin-top:12px;
+}
+
+.section-label{
+    color:var(--gold);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:12px;
+}
+
+.player-box{
     width:100%;
-    padding:14px;
-    font-size:17px;
-    background:#344d86;
+    aspect-ratio:16/9;
+    background:#000;
+    border-radius:var(--radius);
+    overflow:hidden;
+    border:1px solid rgba(232,189,105,.2);
+    box-shadow:0 18px 55px rgba(0,0,0,.38);
+    position:relative;
+}
+
+#player{
+    width:100%;
+    height:100%;
+    background:#000;
+}
+
+#player iframe,
+#player video{
+    width:100%;
+    height:100%;
+    border:0;
+    display:block;
+    background:#000;
+}
+
+.player-placeholder{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    color:var(--muted);
+}
+
+.player-placeholder .play-icon{
+    width:65px;
+    height:65px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    background:rgba(232,189,105,.13);
+    border:1px solid rgba(232,189,105,.3);
+    color:var(--gold);
+    font-size:25px;
+    margin-bottom:15px;
+}
+
+.player-placeholder p{font-size:13px}
+
+.player-nav{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:13px;
+}
+
+.nav-btn{
+    flex:1;
+    padding:13px;
+    background:var(--surface2);
     color:#fff;
-    border:none;
-    border-radius:10px;
-    font-weight:bold;
+    border:1px solid var(--border);
+    border-radius:12px;
+    font-weight:700;
+    font-size:12px;
     cursor:pointer;
-    margin-top:8px;
+    transition:.2s;
+}
+
+.nav-btn:hover:not(:disabled){
+    border-color:var(--gold);
+    color:var(--gold);
+}
+
+.download-area{margin-top:12px}
+
+#downloadBtn{
+    width:100%;
+    padding:15px;
+    border:0;
+    border-radius:12px;
+    background:linear-gradient(110deg,#c89542,#f0ce83);
+    color:#17120a;
+    font-size:13px;
+    font-weight:900;
+    cursor:pointer;
+    display:none;
+    transition:.2s;
+}
+
+#downloadBtn:hover:not(:disabled){
+    filter:brightness(1.1);
+    transform:translateY(-1px);
+}
+
+#downloadFallback{
+    display:none;
+    margin-top:12px;
+    padding:14px;
+    background:var(--surface2);
+    border:1px solid var(--border);
+    border-radius:12px;
+    font-size:12px;
+    line-height:1.7;
+    color:#c3cede;
+}
+
+#downloadFallback a{
+    color:var(--gold2);
+    font-weight:800;
+    text-decoration:underline;
+}
+
+.episodes-section{margin-top:38px}
+
+.episodes-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.episodes-header h2{
+    font-size:19px;
+    font-weight:900;
+}
+
+.episode-count{
+    color:var(--gold);
+    font-size:11px;
+    font-weight:800;
 }
 
 .episodes{
     display:grid;
-    gap:8px;
-    margin-top:12px;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
 }
 
 .episode{
-    background:#1b253c;
-    border:1px solid #2d3d61;
-    padding:12px;
-    border-radius:8px;
+    background:linear-gradient(145deg,#151f30,#101827);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:13px;
     cursor:pointer;
+    transition:border-color .2s,background .2s,transform .2s;
+    min-width:0;
+    text-align:left;
+    color:white;
+}
+
+.episode:hover{
+    border-color:rgba(232,189,105,.5);
+    transform:translateY(-2px);
 }
 
 .episode.active{
-    background:#4b62b5;
-    border-color:#7188df;
-    font-weight:bold;
+    background:linear-gradient(120deg,rgba(232,189,105,.18),rgba(232,189,105,.05));
+    border-color:var(--gold);
+}
+
+.episode-number{
+    flex-shrink:0;
+    width:42px;
+    height:42px;
+    border-radius:11px;
+    background:var(--surface3);
+    display:grid;
+    place-items:center;
+    font-size:13px;
+    font-weight:900;
+    color:var(--gold);
+}
+
+.episode.active .episode-number{
+    background:var(--gold);
+    color:#17120a;
+}
+
+.episode-info{
+    flex:1;
+    min-width:0;
+}
+
+.episode-title{
+    display:block;
+    font-size:12px;
+    font-weight:800;
+    line-height:1.5;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+}
+
+.episode-subtitle{
+    display:block;
+    color:var(--muted);
+    font-size:10px;
+    margin-top:5px;
+}
+
+.episode-play{
+    color:var(--gold);
+    font-size:17px;
+    flex-shrink:0;
+}
+
+.empty-state{
+    padding:35px 15px;
+    text-align:center;
+    border:1px dashed var(--border);
+    border-radius:15px;
+    color:var(--muted);
+    font-size:13px;
+    grid-column:1/-1;
+    line-height:1.8;
+}
+
+.loading{
+    padding:45px 15px;
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+}
+
+.spinner{
+    width:28px;
+    height:28px;
+    border:3px solid #263146;
+    border-top-color:var(--gold);
+    border-radius:50%;
+    animation:spin .8s linear infinite;
+    margin:0 auto 15px;
+}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.footer{
+    text-align:center;
+    color:#58657a;
+    font-size:10px;
+    padding:25px 10px;
+    border-top:1px solid var(--border);
+    margin-top:40px;
+    letter-spacing:1px;
+}
+
+@media(max-width:850px){
+    .episodes{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:540px){
+    .topbar{
+        padding:12px 15px;
+        min-height:65px;
+    }
+
+    .logo img{height:36px}
+    .brand{font-size:11px}
+    .brand small{font-size:8px}
+
+    .back-btn{
+        padding:9px 12px;
+        font-size:10px;
+    }
+
+    .page{padding:22px 13px 45px}
+
+    .episodes{
+        grid-template-columns:1fr;
+        gap:9px;
+    }
+
+    .episode{padding:12px}
+
+    .player-nav{gap:8px}
+
+    .nav-btn{
+        padding:12px 8px;
+        font-size:11px;
+    }
+
+    .episodes-header h2{font-size:17px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- KIBANDA ACCESS CHECK -->
-<script type="module">
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+<header class="topbar">
+    <div class="logo">
+        <img src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png"
+             alt="BUSANSO Nation">
+        <div class="brand">
+            BUSANSO NATION
+            <small>WITH KING VJ</small>
+        </div>
+    </div>
 
-const supabase = createClient(
-    'https://dhkfhhybzcxdeoalcfqx.supabase.co',
-    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJIUzI1NiIsInR5cCI6IkpXVCJ9'
-);
+    <button class="back-btn" onclick="history.back()">
+        ← GO BACK
+    </button>
+</header>
 
-(async () => {
+<main class="page">
 
-    const user_id = localStorage.getItem("user_id");
+    <section class="series-heading">
+        <h1 id="title">Loading series...</h1>
+        <div id="meta">BUSANSO SERIES</div>
+        <p id="synopsis"></p>
+        <div class="cast" id="cast"></div>
+    </section>
 
-    if (!user_id) {
-        location.replace("auth.html");
-        return;
-    }
+    <section class="player-section" id="playerSection">
 
-    const { data, error } = await supabase
-        .from("profiles")
-        .select("membership,expires_at")
-        .eq("id", user_id)
-        .single();
+        <div class="section-label">NOW PLAYING</div>
 
-    if (error || !data) {
-        console.error("KIBANDA ACCESS CHECK FAILED:", error);
-        location.replace("auth.html");
-        return;
-    }
+        <div class="player-box">
+            <div id="player">
+                <div class="player-placeholder">
+                    <div class="play-icon">▶</div>
+                    <p>Preparing your episode...</p>
+                </div>
+            </div>
+        </div>
 
-    const membership = String(data.membership || "").toLowerCase().trim();
-    const expiresAt = data.expires_at;
-    const expiryTime = expiresAt ? new Date(expiresAt).getTime() : NaN;
-    const now = Date.now();
+        <div class="player-nav">
+            <button class="nav-btn" id="prevBtn" disabled>
+                ◀ PREVIOUS
+            </button>
 
-    localStorage.setItem("membership", membership);
+            <button class="nav-btn" id="nextBtn" disabled>
+                NEXT EPISODE ▶
+            </button>
+        </div>
 
-    if (expiresAt) {
-        localStorage.setItem("expires_at", expiresAt);
-    } else {
-        localStorage.removeItem("expires_at");
-    }
+        <div class="download-area">
+            <button id="downloadBtn">⬇ DOWNLOAD EPISODE</button>
+            <div id="downloadFallback"></div>
+        </div>
 
-    console.log("KIBANDA ACCESS:", {
-        membership,
-        expiresAt,
-        now
-    });
+    </section>
 
-    if (
-        membership !== "kibanda" ||
-        !Number.isFinite(expiryTime) ||
-        expiryTime <= now
-    ) {
-        location.replace("kibwatch.html");
-        return;
-    }
+    <section class="episodes-section">
 
-    document.documentElement.dataset.kibandaAccess = "granted";
+        <div class="episodes-header">
+            <h2>All Episodes</h2>
+            <span class="episode-count" id="episodeCount">Loading...</span>
+        </div>
 
-})();
-</script>
+        <div class="episodes" id="episodeList">
+            <div class="loading">
+                <div class="spinner"></div>
+                Loading all episodes...
+            </div>
+        </div>
 
+    </section>
 
-<div class="logo">
-    <img
-        src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png"
-        alt="BUSANSO Nation"
-    >
-</div>
+</main>
 
-<div class="player-nav">
-    <button id="prevBtn">◀ Previous</button>
-    <button id="nextBtn">Next ▶</button>
-</div>
-
-<div class="player" id="player"></div>
-
-<button id="downloadBtn">⬇ Download Episode</button>
-
-<div id="downloadProgress">
-    <div id="downloadBar"></div>
-</div>
-
-<div id="progressText">Preparing download...</div>
-
-<div class="details">
-
-    <h1 id="title">Loading Series...</h1>
-
-    <div id="meta"></div>
-
-    <p id="synopsis"></p>
-
-    <div class="cast" id="cast"></div>
-
-    <button id="episodesBtn">📺 Episodes</button>
-
-    <div
-        class="episodes"
-        id="episodeList"
-        style="display:none"
-    ></div>
-
-</div>
-
+<footer class="footer">
+    BUSANSO NATION · KING VJ THE BUSANSO MASTER
+</footer>
 
 <script type="module">
 
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+import { createClient }
+from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+
+
+/* =====================================================
+   SUPABASE CONNECTION
+===================================================== */
+
+const SUPABASE_URL =
+    "https://dhkfhhybzcxdeoalcfqx.supabase.co";
+
+const SUPABASE_ANON_KEY =
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoa2ZoaHliemN4ZGVvYWxjZnF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MzQxNTEsImV4cCI6MjA4ODExMDE1MX0.jZ4NDNPJmO0Ji05TxDqCnzgLIIzKf9uCx3WrSgk2DaY";
 
 const supabase = createClient(
-    'https://dhkfhhybzcxdeoalcfqx.supabase.co',
-    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJIUzI1NiIsInR5cCI6IkpXVCJ9'
+    SUPABASE_URL,
+    SUPABASE_ANON_KEY,
+    {
+        auth:{
+            persistSession:true,
+            autoRefreshToken:true,
+            detectSessionInUrl:true
+        }
+    }
 );
+
+
+/* =====================================================
+   ELEMENTS
+===================================================== */
 
 const title = document.getElementById("title");
 const meta = document.getElementById("meta");
 const synopsis = document.getElementById("synopsis");
 const cast = document.getElementById("cast");
+
 const player = document.getElementById("player");
+const playerSection = document.getElementById("playerSection");
+
+const episodeList = document.getElementById("episodeList");
+const episodeCount = document.getElementById("episodeCount");
 
 const prevBtn = document.getElementById("prevBtn");
 const nextBtn = document.getElementById("nextBtn");
-const episodeList = document.getElementById("episodeList");
-const episodesBtn = document.getElementById("episodesBtn");
 const downloadBtn = document.getElementById("downloadBtn");
 
-const progressBar = document.getElementById("downloadBar");
-const progressWrap = document.getElementById("downloadProgress");
-const progressText = document.getElementById("progressText");
+const downloadFallback = document.getElementById("downloadFallback");
 
-const params = new URLSearchParams(location.search);
-const id = params.get("id");
+const seriesId = new URLSearchParams(location.search).get("id");
 
 let serie = null;
-let idx = 0;
+let idx = -1;
 
 
-/* =========================================================
-   FETCH SERIES
-========================================================= */
+/* =====================================================
+   GENERAL HELPERS
+===================================================== */
+
+const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
+
+function showAccessError(message){
+
+    title.textContent = "Membership verification";
+    meta.textContent = "BUSANSO KIBANDA";
+    episodeCount.textContent = "VERIFICATION REQUIRED";
+    episodeList.innerHTML = "";
+
+    const box = document.createElement("div");
+    box.className = "empty-state";
+
+    const messageText = document.createElement("p");
+    messageText.textContent = message;
+
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "TRY AGAIN";
+    retry.style.cssText =
+        "margin-top:16px;padding:12px 22px;border:0;border-radius:9px;background:#e8bd69;color:#17120a;font-weight:900;cursor:pointer";
+
+    retry.addEventListener("click",()=>{
+        location.reload();
+    });
+
+    box.appendChild(messageText);
+    box.appendChild(retry);
+    episodeList.appendChild(box);
+}
+
+
+/* =====================================================
+   PROFILE LOOKUP
+===================================================== */
+
+async function findProfile(column,value){
+
+    if(!value) return {
+        data:null,
+        error:null
+    };
+
+    const {data,error} = await supabase
+        .from("profiles")
+        .select("membership,expires_at")
+        .eq(column,value)
+        .maybeSingle();
+
+    return {data,error};
+}
+
+
+async function findPackageType(column,value){
+
+    if(!value) return {
+        data:null,
+        error:null
+    };
+
+    const {data,error} = await supabase
+        .from("profiles")
+        .select("package_type,expires_at")
+        .eq(column,value)
+        .maybeSingle();
+
+    return {data,error};
+}
+
+
+/* =====================================================
+   KIBANDA MEMBERSHIP VERIFICATION
+===================================================== */
+
+async function checkMembership(){
+
+    let sessionUserId = "";
+    let sessionError = null;
+
+    try{
+
+        const {data,error} =
+            await supabase.auth.getSession();
+
+        sessionError = error;
+
+        sessionUserId =
+            data?.session?.user?.id || "";
+
+    }catch(error){
+
+        sessionError = error;
+
+    }
+
+    if(sessionError){
+        console.warn("SUPABASE SESSION CHECK:",sessionError);
+    }
+
+    const storedUserId =
+        localStorage.getItem("user_id") || "";
+
+    const storedAuthUserId =
+        localStorage.getItem("auth_user_id") ||
+        localStorage.getItem("supabase_auth_user_id") ||
+        "";
+
+    const possibleUserIds = [
+        sessionUserId,
+        storedAuthUserId,
+        storedUserId
+    ].filter((value,index,array)=>
+        value && array.indexOf(value) === index
+    );
+
+    if(!possibleUserIds.length){
+
+        location.replace("auth.html");
+        return false;
+    }
+
+    let profile = null;
+    let lastError = null;
+    let foundBy = "";
+
+    if(sessionUserId){
+
+        for(let attempt=1;attempt<=2;attempt++){
+
+            const result = await findProfile(
+                "auth_user_id",
+                sessionUserId
+            );
+
+            if(result.data && !result.error){
+
+                profile = result.data;
+                foundBy = "auth_user_id";
+                break;
+
+            }
+
+            if(result.error){
+                lastError = result.error;
+                console.warn(
+                    "PROFILE LOOKUP BY auth_user_id:",
+                    result.error
+                );
+            }
+
+            if(attempt<2) await wait(700);
+        }
+    }
+
+    if(!profile && sessionUserId){
+
+        for(let attempt=1;attempt<=2;attempt++){
+
+            const result = await findProfile(
+                "id",
+                sessionUserId
+            );
+
+            if(result.data && !result.error){
+
+                profile = result.data;
+                foundBy = "id";
+                break;
+
+            }
+
+            if(result.error){
+                lastError = result.error;
+                console.warn(
+                    "PROFILE LOOKUP BY id:",
+                    result.error
+                );
+            }
+
+            if(attempt<2) await wait(700);
+        }
+    }
+
+    if(!profile && storedUserId && storedUserId !== sessionUserId){
+
+        const result = await findProfile(
+            "id",
+            storedUserId
+        );
+
+        if(result.data && !result.error){
+
+            profile = result.data;
+            foundBy = "stored_user_id";
+
+        }else if(result.error){
+
+            lastError = result.error;
+
+        }
+    }
+
+    if(!profile && storedAuthUserId &&
+       storedAuthUserId !== sessionUserId){
+
+        const result = await findProfile(
+            "id",
+            storedAuthUserId
+        );
+
+        if(result.data && !result.error){
+
+            profile = result.data;
+            foundBy = "stored_auth_user_id";
+
+        }else if(result.error){
+
+            lastError = result.error;
+
+        }
+    }
+
+    if(profile && !String(profile.membership || "").trim()){
+
+        let packageProfile = null;
+        const identityChecks = [];
+
+        if(foundBy === "auth_user_id" && sessionUserId){
+            identityChecks.push(["auth_user_id",sessionUserId]);
+        }
+
+        if(sessionUserId){
+            identityChecks.push(["id",sessionUserId]);
+        }
+
+        if(storedUserId){
+            identityChecks.push(["id",storedUserId]);
+        }
+
+        for(const [column,value] of identityChecks){
+
+            const result = await findPackageType(column,value);
+
+            if(result.data && !result.error){
+                packageProfile = result.data;
+                break;
+            }
+
+            if(result.error){
+                console.warn(
+                    "PACKAGE TYPE LOOKUP:",
+                    result.error
+                );
+            }
+        }
+
+        if(packageProfile){
+            profile.membership = packageProfile.package_type;
+            profile.expires_at = packageProfile.expires_at;
+        }
+    }
+
+    if(!profile){
+
+        console.error(
+            "KIBANDA PROFILE COULD NOT BE FOUND:",
+            lastError
+        );
+
+        showAccessError(
+            "We detected your login, but could not find your membership record in Supabase. Your subscription has not been rejected. Please check your connection and try again."
+        );
+
+        return false;
+    }
+
+    const membership =
+        String(profile.membership || "")
+        .trim()
+        .toLowerCase();
+
+    const expiresAt = profile.expires_at;
+
+    const expiryTime = expiresAt
+        ? new Date(expiresAt).getTime()
+        : NaN;
+
+    console.log("BUSANSO MEMBERSHIP VERIFICATION:",{
+        membership,
+        expiresAt,
+        foundBy,
+        sessionUserId,
+        expiryTime
+    });
+
+    if(sessionUserId){
+        localStorage.setItem("auth_user_id",sessionUserId);
+    }
+
+    if(storedUserId){
+        localStorage.setItem("user_id",storedUserId);
+    }
+
+    localStorage.setItem("membership",membership);
+
+    if(expiresAt){
+        localStorage.setItem("expires_at",expiresAt);
+    }else{
+        localStorage.removeItem("expires_at");
+    }
+
+    if(
+        membership !== "kibanda" ||
+        !Number.isFinite(expiryTime) ||
+        expiryTime <= Date.now()
+    ){
+
+        location.replace("kibwatch.html");
+        return false;
+    }
+
+    document.documentElement.dataset.kibandaAccess = "granted";
+
+    return true;
+}
+
+
+/* =====================================================
+   FETCH SERIES AND EPISODES
+===================================================== */
 
 async function fetchSerie(){
 
-    const { data, error } = await supabase
-        .from('series')
-        .select('*,episodes(*)')
-        .eq('id', id)
+    if(!seriesId){
+
+        title.textContent = "Series not found";
+
+        episodeList.innerHTML = `
+            <div class="empty-state">
+                Missing series ID.
+            </div>
+        `;
+
+        episodeCount.textContent = "NO SERIES ID";
+
+        return;
+    }
+
+    const {data,error} = await supabase
+        .from("series")
+        .select("*,episodes(*)")
+        .eq("id",seriesId)
         .single();
 
     if(error || !data){
-        title.textContent = "Series not found";
-        console.error("SERIES FETCH ERROR:", error);
+
+        console.error("SERIES FETCH ERROR:",error);
+
+        title.textContent = "Series loading failed";
+
+        episodeList.innerHTML = `
+            <div class="empty-state">
+                We could not load this series.
+                Please refresh the page.
+            </div>
+        `;
+
+        episodeCount.textContent = "UNAVAILABLE";
+
         return;
     }
 
     serie = data;
 
-    // Preserve original episode ordering logic.
-    if(Array.isArray(serie.episodes)){
-
-        serie.episodes = serie.episodes
-            .map((ep, originalIndex) => ({
-                ...ep,
-                __originalIndex: originalIndex
-            }))
-            .sort((a,b) => {
-
-                const an = Number(a.episode_number);
-                const bn = Number(b.episode_number);
-
-                if(Number.isFinite(an) && Number.isFinite(bn)){
-                    return an - bn;
-                }
-
-                if(Number.isFinite(an)){
-                    return -1;
-                }
-
-                if(Number.isFinite(bn)){
-                    return 1;
-                }
-
-                return a.__originalIndex - b.__originalIndex;
-            });
+    if(!Array.isArray(serie.episodes)){
+        serie.episodes = [];
     }
+
+    serie.episodes = serie.episodes
+        .map((ep,originalIndex)=>({
+            ...ep,
+            __originalIndex:originalIndex
+        }))
+        .sort((a,b)=>{
+
+            const an = Number(a.episode_number);
+            const bn = Number(b.episode_number);
+
+            if(Number.isFinite(an) && Number.isFinite(bn)){
+                return an-bn;
+            }
+
+            if(Number.isFinite(an)) return -1;
+            if(Number.isFinite(bn)) return 1;
+
+            return a.__originalIndex-b.__originalIndex;
+        });
 
     populateSeries();
 }
 
 
-/* =========================================================
-   POPULATE SERIES
-========================================================= */
+/* =====================================================
+   POPULATE SERIES DETAILS
+===================================================== */
 
 function populateSeries(){
 
-    title.textContent = serie.title;
+    title.textContent =
+        serie.title || "BUSANSO Series";
+
+    const details = [
+        serie.genre,
+        serie.country,
+        serie.year
+    ].filter(Boolean);
 
     meta.textContent =
-        `${serie.genre} • ${serie.country} • ${serie.year}`;
+        details.join("  •  ") || "BUSANSO SERIES";
 
-    synopsis.textContent = serie.synopsis || "";
+    synopsis.textContent =
+        serie.synopsis || "";
 
     cast.innerHTML = "";
 
-    serie.cast?.forEach(c => {
+    if(Array.isArray(serie.cast)){
 
-        const span = document.createElement("span");
+        serie.cast.forEach(person=>{
 
-        span.textContent = c;
+            const span = document.createElement("span");
+            span.textContent = person;
 
-        cast.appendChild(span);
-    });
+            cast.appendChild(span);
+        });
+    }
+
+    renderEpisodes();
+}
+
+
+/* =====================================================
+   DISPLAY ALL EPISODES
+===================================================== */
+
+function renderEpisodes(){
 
     episodeList.innerHTML = "";
 
-    serie.episodes.forEach((ep,i) => {
+    const episodes = serie.episodes;
 
-        const div = document.createElement("div");
+    episodeCount.textContent =
+        `${episodes.length} EPISODES`;
 
-        div.className = "episode";
+    if(!episodes.length){
+
+        episodeList.innerHTML = `
+            <div class="empty-state">
+                No episodes are currently available.
+            </div>
+        `;
+
+        return;
+    }
+
+    episodes.forEach((ep,i)=>{
 
         const episodeNumber =
             Number.isFinite(Number(ep.episode_number))
                 ? ep.episode_number
-                : i + 1;
+                : i+1;
 
-        div.textContent = `Episode ${episodeNumber}`;
+        const card = document.createElement("button");
 
-        div.onclick = () => playEpisode(i);
+        card.type = "button";
+        card.className = "episode";
+        card.dataset.index = i;
 
-        episodeList.appendChild(div);
+        const number = document.createElement("span");
+        number.className = "episode-number";
+        number.textContent = episodeNumber;
+
+        const info = document.createElement("span");
+        info.className = "episode-info";
+
+        const episodeTitle = document.createElement("span");
+        episodeTitle.className = "episode-title";
+        episodeTitle.textContent =
+            ep.title || `Episode ${episodeNumber}`;
+
+        const subtitle = document.createElement("span");
+        subtitle.className = "episode-subtitle";
+        subtitle.textContent = "TAP TO WATCH";
+
+        info.appendChild(episodeTitle);
+        info.appendChild(subtitle);
+
+        const icon = document.createElement("span");
+        icon.className = "episode-play";
+        icon.textContent = "▶";
+
+        card.appendChild(number);
+        card.appendChild(info);
+        card.appendChild(icon);
+
+        card.addEventListener("click",()=>{
+            playEpisode(i,true);
+        });
+
+        episodeList.appendChild(card);
     });
 
-    if(serie.episodes.length){
-        playEpisode(0);
+    playEpisode(0,false);
+}
+
+
+/* =====================================================
+   VIDEO URL HELPERS
+===================================================== */
+
+function isYouTube(url){
+    return /youtube\.com|youtu\.be/i.test(url || "");
+}
+
+
+function getYouTubeId(url){
+
+    try{
+
+        const parsed = new URL(url);
+
+        if(parsed.hostname.includes("youtu.be")){
+            return parsed.pathname.split("/").filter(Boolean)[0] || "";
+        }
+
+        if(parsed.pathname.includes("/embed/")){
+            return parsed.pathname.split("/embed/")[1].split("/")[0];
+        }
+
+        if(parsed.pathname.includes("/shorts/")){
+            return parsed.pathname.split("/shorts/")[1].split("/")[0];
+        }
+
+        return parsed.searchParams.get("v") || "";
+
+    }catch(error){
+
+        return "";
+
     }
 }
 
 
-/* =========================================================
-   VIDEO URL NORMALIZER
-========================================================= */
+function getDriveId(url){
+
+    try{
+
+        const parsed = new URL(url);
+
+        const match =
+            parsed.pathname.match(/\/d\/([^/]+)/);
+
+        return match
+            ? match[1]
+            : parsed.searchParams.get("id") || "";
+
+    }catch(error){
+
+        return "";
+
+    }
+}
+
 
 function normalizeVideo(url){
 
     if(!url) return "";
 
-    /* YOUTUBE */
+    url = String(url).trim();
 
-    if(
-        url.includes("youtube.com") ||
-        url.includes("youtu.be")
-    ){
+    if(isYouTube(url)){
 
-        let videoId = "";
+        const videoId = getYouTubeId(url);
 
-        if(url.includes("youtu.be/")){
+        if(!videoId) return "";
 
-            videoId =
-                url.split("youtu.be/")[1].split("?")[0];
-        }
-
-        else if(url.includes("watch?v=")){
-
-            videoId =
-                new URL(url).searchParams.get("v");
-        }
-
-        else if(url.includes("/embed/")){
-
-            return url;
-        }
-
-        if(videoId){
-            return `https://www.youtube.com/embed/${videoId}`;
-        }
+        return `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?rel=0`;
     }
 
+    if(/vimeo\.com/i.test(url)){
 
-    /* VIMEO */
-
-    if(url.includes("vimeo.com")){
-
-        if(url.includes("player.vimeo.com")){
+        if(/player\.vimeo\.com\/video\//i.test(url)){
             return url;
         }
 
-        const match = url.match(/vimeo\.com\/(\d+)/);
+        const match = url.match(/vimeo\.com\/(?:video\/)?(\d+)/);
 
-        if(match && match[1]){
+        if(match){
             return `https://player.vimeo.com/video/${match[1]}`;
         }
     }
 
-
-    /* GOOGLE DRIVE */
-
-    if(url.includes("drive.google.com")){
-
-        if(url.includes("/preview")){
-            return url;
-        }
-
-        let driveId = "";
-
-        const match = url.match(/\/d\/([^\/]+)/);
-
-        if(match && match[1]){
-            driveId = match[1];
-        } else {
-
-            driveId =
-                new URL(url).searchParams.get("id");
-        }
-
-        if(driveId){
-            return `https://drive.google.com/file/d/${driveId}/preview`;
-        }
-    }
-
-
-    /* OTHER VIDEO URLS */
-
-    return url;
-}
-
-
-/* =========================================================
-   YOUTUBE CHECK
-========================================================= */
-
-function isYouTube(url){
-
-    return /youtube\.com|youtu\.be/i.test(url || "");
-}
-
-
-/* =========================================================
-   GOOGLE DRIVE DOWNLOAD LINK
-========================================================= */
-
-function getDownloadLink(url){
-
-    if(!url) return "";
-
     if(/drive\.google\.com/i.test(url)){
 
-        let driveId = "";
+        const driveId = getDriveId(url);
 
-        const match = url.match(/\/d\/([^/?]+)/);
+        if(!driveId) return "";
 
-        if(match && match[1]){
-
-            driveId = match[1];
-
-        } else {
-
-            try{
-
-                driveId =
-                    new URL(url).searchParams.get("id") || "";
-
-            }catch(error){}
-        }
-
-        return driveId
-            ? `https://drive.google.com/uc?export=download&id=${encodeURIComponent(driveId)}`
-            : url;
+        return `https://drive.google.com/file/d/${encodeURIComponent(driveId)}/preview`;
     }
 
     return url;
 }
 
 
-/* =========================================================
-   FILE EXTENSION
-========================================================= */
+/* =====================================================
+   CREATE PLAYER
+===================================================== */
 
-function getFileExtension(url){
+function createPlayer(originalUrl){
+
+    player.innerHTML = "";
+
+    if(!originalUrl){
+        showPlayerMessage("This episode has no video link yet.");
+        return;
+    }
+
+    const videoUrl = normalizeVideo(originalUrl);
+
+    if(!videoUrl){
+        showPlayerMessage("The episode video link is invalid.");
+        return;
+    }
+
+    let element;
+
+    if(
+        isYouTube(originalUrl) ||
+        /vimeo\.com|drive\.google\.com/i.test(originalUrl)
+    ){
+
+        element = document.createElement("iframe");
+
+        element.src = videoUrl;
+
+        element.allow =
+            "autoplay; fullscreen; encrypted-media; picture-in-picture";
+
+        element.allowFullscreen = true;
+
+        element.referrerPolicy =
+            "strict-origin-when-cross-origin";
+
+    }else{
+
+        element = document.createElement("video");
+
+        element.src = videoUrl;
+        element.controls = true;
+        element.playsInline = true;
+        element.preload = "metadata";
+
+        element.setAttribute("controlsList","nodownload");
+
+        element.addEventListener("error",()=>{
+            console.error("VIDEO PLAYBACK ERROR:",videoUrl);
+        });
+    }
+
+    player.appendChild(element);
+}
+
+
+function showPlayerMessage(message){
+
+    player.innerHTML = "";
+
+    const placeholder = document.createElement("div");
+    placeholder.className = "player-placeholder";
+
+    const icon = document.createElement("div");
+    icon.className = "play-icon";
+    icon.textContent = "▶";
+
+    const text = document.createElement("p");
+    text.textContent = message;
+
+    placeholder.appendChild(icon);
+    placeholder.appendChild(text);
+
+    player.appendChild(placeholder);
+}
+
+
+/* =====================================================
+   DIRECT DOWNLOAD SYSTEM
+
+   IMPORTANT:
+   - No fetch()
+   - No Blob()
+   - No XMLHttpRequest
+   - No waiting for the whole video to download in JS
+
+   The browser requests the original file directly.
+===================================================== */
+
+function downloadDirectVideo(originalUrl){
+
+    if(!originalUrl) return;
+
+    let parsed;
 
     try{
-
-        const pathname = new URL(url).pathname;
-
-        const match =
-            pathname.match(/\.([a-z0-9]{2,5})$/i);
-
-        return match
-            ? match[1].toLowerCase()
-            : "mp4";
-
+        parsed = new URL(originalUrl);
     }catch(error){
-
-        return "mp4";
-    }
-}
-
-
-/* =========================================================
-   SAFE FILE NAME
-========================================================= */
-
-function makeDownloadFilename(episodeNumber, url){
-
-    const safeSeriesName =
-        (serie.title || "BUSANSO-Series")
-            .replace(/[^a-z0-9-_]/gi,"-")
-            .replace(/-+/g,"-");
-
-    const extension = getFileExtension(url);
-
-    return `${safeSeriesName}-Episode-${episodeNumber}.${extension}`;
-}
-
-
-/* =========================================================
-   DOWNLOAD REMOTE VIDEO
-=========================================================
-
-   This handles:
-   - Cloudflare R2 public URLs
-   - R2 custom-domain URLs
-   - Direct MP4 links
-   - Other direct video file URLs
-
-   It does not depend on recognizing the R2 hostname.
-
-   The remote server must allow CORS GET requests from
-   the BUSANSO website for browser-based downloads.
-========================================================= */
-
-async function downloadRemoteVideo(url, filename){
-
-    progressWrap.style.display = "block";
-    progressText.style.display = "block";
-
-    progressBar.style.width = "5%";
-    progressText.textContent = "Connecting to video storage...";
-
-    const response = await fetch(url, {
-        method: "GET",
-        mode: "cors",
-        credentials: "omit",
-        cache: "no-store"
-    });
-
-    if(!response.ok){
-
-        throw new Error(
-            `Video server returned HTTP ${response.status}.`
-        );
+        alert("This episode has an invalid video link.");
+        return;
     }
 
-    if(!response.body){
-
-        throw new Error(
-            "The video server did not return a downloadable file."
-        );
+    if(!["http:","https:"].includes(parsed.protocol)){
+        alert("This video link is not supported.");
+        return;
     }
 
-    progressBar.style.width = "35%";
-    progressText.textContent = "Receiving video file...";
+    downloadFallback.style.display = "none";
 
-    const blob = await response.blob();
+    /*
+       Direct browser navigation.
 
-    if(!blob || !blob.size){
+       This does not require CORS permission because the
+       page is not trying to read the remote file with JS.
 
-        throw new Error(
-            "The downloaded video file is empty."
-        );
-    }
+       The remote server must return:
+       Content-Disposition: attachment
 
-    progressBar.style.width = "85%";
-    progressText.textContent = "Preparing your file...";
-
-    const objectUrl = URL.createObjectURL(blob);
+       if it should force a download instead of playback.
+    */
 
     const link = document.createElement("a");
 
-    link.href = objectUrl;
-    link.download = filename;
+    link.href = parsed.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
     link.style.display = "none";
 
     document.body.appendChild(link);
-
     link.click();
-
     link.remove();
 
-    progressBar.style.width = "100%";
-    progressText.textContent = "Download started.";
+    /*
+       Show a helpful message. Do not falsely report that
+       the download has completed; the file server controls
+       whether the browser downloads or plays the file.
+    */
 
-    setTimeout(() => {
+    const message = document.createElement("p");
+    message.textContent =
+        "Your video link has been opened. If the video plays instead of downloading, the video server must be configured to send Content-Disposition: attachment.";
 
-        URL.revokeObjectURL(objectUrl);
+    const line = document.createElement("br");
 
-        progressWrap.style.display = "none";
-        progressText.style.display = "none";
-        progressBar.style.width = "0%";
+    const fallbackLink = document.createElement("a");
+    fallbackLink.href = parsed.href;
+    fallbackLink.target = "_blank";
+    fallbackLink.rel = "noopener noreferrer";
+    fallbackLink.textContent = "OPEN ORIGINAL VIDEO";
 
-    }, 2500);
+    downloadFallback.appendChild(message);
+    downloadFallback.appendChild(line);
+    downloadFallback.appendChild(fallbackLink);
+
+    downloadFallback.style.display = "block";
 }
 
 
-/* =========================================================
-   DOWNLOAD ERROR DISPLAY
-========================================================= */
+/* =====================================================
+   GOOGLE DRIVE DOWNLOAD
+===================================================== */
 
-function showDownloadError(message){
+function downloadGoogleDrive(originalUrl){
 
-    progressWrap.style.display = "none";
-    progressText.style.display = "none";
-    progressBar.style.width = "0%";
+    const driveId = getDriveId(originalUrl);
 
-    alert(message);
+    if(!driveId){
+        alert("Invalid Google Drive episode link.");
+        return;
+    }
+
+    const downloadUrl =
+        `https://drive.google.com/uc?export=download&id=${encodeURIComponent(driveId)}`;
+
+    /*
+       Google may show its own confirmation page for large
+       files. Google Drive handles that confirmation.
+    */
+
+    window.open(
+        downloadUrl,
+        "_blank",
+        "noopener,noreferrer"
+    );
 }
 
 
-/* =========================================================
-   PLAY EPISODE AND CONFIGURE DOWNLOAD
-========================================================= */
+/* =====================================================
+   PLAY SELECTED EPISODE
+===================================================== */
 
-function playEpisode(i){
+function playEpisode(i,shouldScroll=false){
 
     if(
         !serie ||
         !Array.isArray(serie.episodes) ||
         !serie.episodes[i]
     ){
-
-        downloadBtn.style.display = "none";
-
         return;
     }
 
@@ -741,215 +1426,165 @@ function playEpisode(i){
     const originalUrl =
         String(ep.video || "").trim();
 
-    const videoURL =
-        normalizeVideo(originalUrl);
-
-    player.innerHTML = videoURL
-        ? `<iframe src="${videoURL}" allowfullscreen></iframe>`
-        : '<p style="padding:16px">Episode video is unavailable.</p>';
-
-
     const episodeNumber =
         Number.isFinite(Number(ep.episode_number))
             ? ep.episode_number
-            : i + 1;
+            : i+1;
 
+    downloadFallback.style.display = "none";
+    downloadFallback.innerHTML = "";
 
-    /* =====================================================
-       DOWNLOAD BUTTON RULES
+    createPlayer(originalUrl);
+
+    /*
+       DOWNLOAD RULES:
 
        YouTube:
-       - No download button.
+       Hide the Download button.
 
        Google Drive:
-       - Use Google Drive download page.
+       Use the Drive download endpoint.
 
-       R2 / custom R2 domains / other URLs:
-       - Enable download button.
-       - Download the remote file through fetch.
-    ===================================================== */
+       R2 / cdn.busanso.com / other direct URLs:
+       Open the original file directly in the browser.
+    */
 
-    downloadBtn.onclick = null;
-    downloadBtn.disabled = false;
-
-    const youtubeVideo = isYouTube(originalUrl);
-
-    const hasVideoUrl = Boolean(originalUrl);
+    const youtube = isYouTube(originalUrl);
 
     downloadBtn.style.display =
-        (hasVideoUrl && !youtubeVideo)
+        originalUrl && !youtube
             ? "block"
             : "none";
 
     downloadBtn.textContent =
-        `⬇ Download Episode ${episodeNumber}`;
+        `⬇ DOWNLOAD EPISODE ${episodeNumber}`;
 
+    downloadBtn.onclick = null;
 
-    if(hasVideoUrl && !youtubeVideo){
+    if(originalUrl && !youtube){
 
-        downloadBtn.onclick = async () => {
-
-            if(downloadBtn.disabled){
-                return;
-            }
-
-            /* GOOGLE DRIVE */
+        downloadBtn.onclick = ()=>{
 
             if(/drive\.google\.com/i.test(originalUrl)){
 
-                const link = getDownloadLink(originalUrl);
-
-                if(!link){
-
-                    alert(
-                        "This Google Drive episode link is invalid or missing its file ID."
-                    );
-
-                    return;
-                }
-
-                // Keep the original Google Drive download behavior.
-                window.open(
-                    link,
-                    "_blank",
-                    "noopener,noreferrer"
-                );
-
+                downloadGoogleDrive(originalUrl);
                 return;
             }
 
-
-            /* R2 AND ALL OTHER DIRECT VIDEO FILES */
-
-            const filename =
-                makeDownloadFilename(
-                    episodeNumber,
-                    originalUrl
-                );
-
-            const originalText =
-                downloadBtn.textContent;
-
-            downloadBtn.disabled = true;
-
-            downloadBtn.textContent =
-                "Preparing download...";
-
-            progressWrap.style.display = "block";
-            progressText.style.display = "block";
-
-            progressBar.style.width = "5%";
-
-            progressText.textContent =
-                "Connecting to video storage...";
-
-            try{
-
-                await downloadRemoteVideo(
-                    originalUrl,
-                    filename
-                );
-
-            }catch(error){
-
-                console.error(
-                    "VIDEO DOWNLOAD ERROR:",
-                    error
-                );
-
-                showDownloadError(
-                    "The episode could not be downloaded.\n\n" +
-                    "Possible causes:\n" +
-                    "1. The R2 bucket does not allow CORS requests from BUSANSO.\n" +
-                    "2. The video URL is not publicly accessible.\n" +
-                    "3. The video server rejected the request.\n\n" +
-                    "Error: " + error.message
-                );
-
-            }finally{
-
-                downloadBtn.disabled = false;
-
-                downloadBtn.textContent =
-                    originalText;
-            }
+            downloadDirectVideo(originalUrl);
         };
     }
 
+    /*
+       UPDATE SELECTED EPISODE
+    */
 
-    /* ACTIVE EPISODE */
+    document.querySelectorAll(".episode").forEach((card,j)=>{
 
-    document.querySelectorAll(".episode").forEach((el,j) => {
+        const active = j === i;
 
-        el.classList.toggle("active", i === j);
+        card.classList.toggle("active",active);
 
+        const subtitle =
+            card.querySelector(".episode-subtitle");
+
+        if(subtitle){
+            subtitle.textContent =
+                active ? "NOW PLAYING" : "TAP TO WATCH";
+        }
     });
+
+    /*
+       PREVIOUS / NEXT
+    */
 
     prevBtn.disabled = i === 0;
 
     nextBtn.disabled =
-        i === serie.episodes.length - 1;
+        i === serie.episodes.length-1;
+
+    /*
+       Scroll only when a user selects another episode.
+    */
+
+    if(shouldScroll){
+
+        requestAnimationFrame(()=>{
+
+            playerSection.scrollIntoView({
+                behavior:"smooth",
+                block:"start"
+            });
+
+        });
+    }
 }
 
 
-/* =========================================================
-   EPISODE NAVIGATION
-========================================================= */
+/* =====================================================
+   PREVIOUS / NEXT BUTTONS
+===================================================== */
 
-prevBtn.onclick = () => {
+prevBtn.addEventListener("click",()=>{
 
-    if(idx > 0){
-        playEpisode(idx - 1);
+    if(idx>0){
+        playEpisode(idx-1,true);
     }
-};
 
-nextBtn.onclick = () => {
+});
+
+
+nextBtn.addEventListener("click",()=>{
 
     if(
         serie &&
-        idx < serie.episodes.length - 1
+        idx<serie.episodes.length-1
     ){
-        playEpisode(idx + 1);
+        playEpisode(idx+1,true);
     }
-};
+
+});
 
 
-/* =========================================================
-   EPISODE LIST TOGGLE
-========================================================= */
+/* =====================================================
+   START PAGE
+===================================================== */
 
-episodesBtn.onclick = () => {
+async function startPage(){
 
-    episodeList.style.display =
-        episodeList.style.display === "none"
-            ? "grid"
-            : "none";
-};
+    try{
+
+        const allowed = await checkMembership();
+
+        if(!allowed){
+            return;
+        }
+
+        await fetchSerie();
+
+    }catch(error){
+
+        console.error("KIBSER PAGE ERROR:",error);
+
+        title.textContent = "Something went wrong";
+
+        episodeList.innerHTML = `
+            <div class="empty-state">
+                We could not load this series.
+                Please refresh and try again.
+            </div>
+        `;
+
+        episodeCount.textContent = "ERROR";
+    }
+}
 
 
-/* =========================================================
-   START
-========================================================= */
-
-fetchSerie();
+startPage();
 
 </script>
 
-<script
-    type="module"
-    src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
-    integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
-    data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1}'
-    crossorigin="anonymous">
-</script>
-
-<script
-    type="module"
-    src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495"
-    integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwQWYv5BlowfhVz26hg=="
-    data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1,"spa":2}'
-    crossorigin="anonymous">
-</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1,"spa":2}' crossorigin="anonymous"></script>
 
 </body>
 </html>
