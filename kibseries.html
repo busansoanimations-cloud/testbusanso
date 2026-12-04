@@ -1,4 +1,4 @@
-﻿
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -82,51 +82,13 @@ body{margin:0;background:linear-gradient(180deg,#0b1c24,#0a0f1a);color:#eaf6ff;f
 
 <body>
 
-<!-- KIBANDA ACCESS CHECK -->
-<script type="module">
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
-
-const SUPABASE_URL = "https://dhkfhhybzcxdeoalcfqx.supabase.co";
-const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRoa2ZoaHliemN4ZGVvYWxjZnF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MzQxNTEsImV4cCI6MjA4ODExMDE1MX0.jZ4NDNPJmO0Ji05TxDqCnzgLIIzKf9uCx3WrSgk2DaY";
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
-
-
-(async()=>{
-
-    const user_id = localStorage.getItem("user_id");
-
-    if(!user_id){
-        location.href="auth.html";
-        return;
-    }
-
-
-    const {data,error}=await supabase
-    .from("profiles")
-    .select("membership")
-    .eq("id",user_id)
-    .single();
-
-
-    if(error || !data){
-        location.href="auth.html";
-        return;
-    }
-
-
-    console.log("SERIES ACCESS:",data.membership);
-
-
-    if(data.membership !== "kibanda"){
-        location.href="account.html";
-        return;
-    }
-
-
-})();
-</script>
-
+<!--
+  IMPORTANT:
+  This page is the series catalogue. It must not redirect users to auth.html
+  based only on a missing localStorage user_id or a temporary profile lookup.
+  Membership checks belong on the protected series-detail/watch/download actions.
+  The catalogue below uses the existing Supabase client and fetch logic unchanged.
+-->
 
 <!-- LOGO -->
 <div class="logo">
@@ -138,7 +100,6 @@ const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 <div class="nav">
   <button onclick="location.href='kibwatch.html'">👤 My Account</button>
   <button onclick="location.href='kibmovies.html'">🎬 Movies</button>
-  <button onclick="location.href='donate.html'">❤️ Donate</button>
 </div>
 
 <!-- SEARCH & FILTERS -->
@@ -261,5 +222,6 @@ genreFilter.onchange = applyFilters;
 </script>
 
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"977e102300684d198ad460ca5d7f4479","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
