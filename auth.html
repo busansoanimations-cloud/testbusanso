@@ -4,991 +4,266 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BUSANSO — Sign In</title>
+<meta name="theme-color" content="#071b16">
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<title>Merry Christmas | BUSANSO Nation</title>
 
 <style>
-*{box-sizing:border-box;}
-
-html,body{
- margin:0;
- padding:0;
- width:100%;
- min-height:100%;
+* {
+    box-sizing: border-box;
 }
 
-body{
- min-height:100vh;
- display:flex;
- align-items:center;
- justify-content:center;
- padding:20px;
- background:radial-gradient(
-  circle at 50% 0%,
-  #3a321b 0%,
-  #171717 35%,
-  #070707 70%,
-  #000 100%
- );
- color:#fff;
- font-family:Arial,Helvetica,sans-serif;
+html, body {
+    margin: 0;
+    min-height: 100%;
 }
 
-.auth-card{
- width:100%;
- max-width:390px;
- padding:40px 28px 30px;
- text-align:center;
- background:linear-gradient(
-  145deg,
-  rgba(255,255,255,.075),
-  rgba(255,255,255,.025)
- );
- border:1px solid rgba(212,175,55,.35);
- border-radius:25px;
- box-shadow:
-  0 25px 80px rgba(0,0,0,.75),
-  0 0 35px rgba(212,175,55,.08);
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    overflow: hidden;
+    color: #fff8e8;
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        radial-gradient(ellipse at 50% 15%, rgba(31,110,73,.45), transparent 48%),
+        radial-gradient(ellipse at 10% 90%, rgba(160,25,35,.22), transparent 42%),
+        linear-gradient(145deg, #061510, #0b2c21 55%, #071812);
 }
 
-.logo{
- width:95px;
- height:95px;
- object-fit:contain;
- display:block;
- margin:0 auto 20px;
- border-radius:20px;
+.scene {
+    width: min(920px, 100%);
+    position: relative;
+    text-align: center;
+    z-index: 2;
 }
 
-.brand{
- margin:0;
- font-size:27px;
- font-weight:900;
- letter-spacing:1.5px;
- background:linear-gradient(
-  90deg,
-  #fff3a6,
-  #d4af37,
-  #fff3a6
- );
- -webkit-background-clip:text;
- -webkit-text-fill-color:transparent;
+.card {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(30px, 7vw, 70px) 22px;
+    border: 1px solid rgba(230,190,95,.62);
+    border-radius: 26px;
+
+    background: linear-gradient(
+        155deg,
+        rgba(7,35,25,.96),
+        rgba(5,21,17,.97)
+    );
+
+    box-shadow:
+        0 25px 90px rgba(0,0,0,.48),
+        inset 0 0 50px rgba(220,174,73,.06);
 }
 
-.subtitle{
- margin-top:9px;
- color:#aaa;
- font-size:12px;
- line-height:1.6;
+.card::before,
+.card::after {
+    content: "✦";
+    position: absolute;
+    color: #e8c46d;
+    opacity: .65;
+    font-size: 30px;
 }
 
-.google-button{
- width:100%;
- height:56px;
- margin-top:30px;
- border:0;
- border-radius:14px;
- background:#fff;
- color:#111;
- font-size:15px;
- font-weight:800;
- cursor:pointer;
- display:flex;
- align-items:center;
- justify-content:center;
- gap:12px;
- box-shadow:0 10px 30px rgba(0,0,0,.35);
- transition:transform .15s ease,box-shadow .15s ease;
+.card::before {
+    top: 22px;
+    left: 25px;
 }
 
-.google-button:hover{
- transform:translateY(-1px);
- box-shadow:0 14px 35px rgba(0,0,0,.45);
+.card::after {
+    bottom: 22px;
+    right: 25px;
 }
 
-.google-button:active{
- transform:translateY(0);
+.logo {
+    width: min(210px, 55%);
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 18px;
+    display: block;
+    filter: drop-shadow(0 5px 14px #0008);
 }
 
-.google-button:disabled{
- opacity:.55;
- cursor:wait;
- transform:none;
+.eyebrow {
+    color: #e9c879;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    font: 600 12px/1.5 Arial, sans-serif;
 }
 
-.google-icon{
- width:21px;
- height:21px;
+h1 {
+    margin: 14px 0 8px;
+    color: #f5d889;
+    font-size: clamp(42px, 9vw, 82px);
+    line-height: .98;
+    text-shadow: 0 4px 25px rgba(226,177,72,.22);
 }
 
-/* NAME AND NUMBER LOGIN */
-.name-number-login{
- display:block;
- width:100%;
- margin-top:13px;
- padding:13px 10px;
- border:1px solid rgba(212,175,55,.45);
- border-radius:12px;
- color:#e6c75a;
- background:rgba(212,175,55,.06);
- font-size:11px;
- font-weight:800;
- letter-spacing:1px;
- text-decoration:none;
- transition:background .15s ease,border-color .15s ease;
+h1 span {
+    display: block;
+    color: #fff8e8;
+    font-size: .67em;
+    margin-top: 12px;
 }
 
-.name-number-login:hover{
- background:rgba(212,175,55,.13);
- border-color:#d4af37;
+.divider {
+    width: 110px;
+    height: 2px;
+    margin: 26px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d8b45f,
+        transparent
+    );
 }
 
-.name-number-login:focus-visible{
- outline:2px solid #d4af37;
- outline-offset:3px;
+.message {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #f6efdc;
+    font: 17px/1.8 Arial, sans-serif;
 }
 
-.status{
- min-height:22px;
- margin-top:17px;
- color:#aaa;
- font-size:12px;
- line-height:1.5;
+.wish {
+    margin: 26px auto 0;
+    color: #e8c879;
+    font-size: clamp(20px, 4vw, 27px);
+    font-style: italic;
 }
 
-.footer{
- margin-top:27px;
- color:#555;
- font-size:10px;
- letter-spacing:.5px;
+.signature {
+    margin-top: 32px;
+    color: #c8d9cc;
+    font: 12px/1.6 Arial, sans-serif;
+    letter-spacing: .16em;
+    text-transform: uppercase;
 }
 
-.gold-line{
- height:1px;
- margin:25px 0 0;
- background:linear-gradient(
-  90deg,
-  transparent,
-  #d4af37,
-  transparent
- );
+.signature strong {
+    display: block;
+    margin-top: 7px;
+    color: #f1d17d;
+    font: bold 16px Arial, sans-serif;
+    letter-spacing: .12em;
+}
+
+/* Falling snow */
+
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.flake {
+    position: absolute;
+    top: -25px;
+    color: #fff;
+    opacity: .75;
+    animation: fall linear infinite;
+    text-shadow: 0 0 8px #fff;
+}
+
+@keyframes fall {
+    to {
+        transform: translate3d(35px, 110vh, 0) rotate(360deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 38px 18px;
+    }
+
+    .message {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .flake {
+        animation: none;
+        display: none;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<main class="auth-card">
+<div class="snow" id="snow" aria-hidden="true"></div>
 
- <img
-  class="logo"
-  src="https://i.ibb.co/hxgrLF35/BUSANSO-New.png"
-  alt="BUSANSO">
+<main class="scene">
+    <section class="card">
 
- <h1 class="brand">
-  BUSANSO NATION
- </h1>
+        <!-- OFFICIAL BUSANSO NATION LOGO -->
+        <img
+            class="logo"
+            src="https://i.ibb.co/qLnWK4VM/2027-logo.png"
+            alt="BUSANSO Nation Logo"
+        >
 
- <div class="subtitle">
-  Sign in securely with your Google account
- </div>
+        <div class="eyebrow">
+            Season's Greetings
+        </div>
 
- <button
-  id="googleButton"
-  class="google-button">
+        <h1>
+            Merry Christmas
+            <span>&amp; Happy New Year!</span>
+        </h1>
 
-  <svg
-   class="google-icon"
-   viewBox="0 0 24 24"
-   aria-hidden="true">
+        <div class="divider"></div>
 
-   <path
-    fill="#4285F4"
-    d="M21.35 12.23c0-.79-.07-1.55-.2-2.27H12v4.3h5.23a4.47 4.47 0 0 1-1.94 2.93v2.44h3.14c1.84-1.69 2.92-4.18 2.92-7.4z"/>
+        <p class="message">
+            May your home be filled with love, your heart with joy,
+            and your days with peace and laughter.
 
-   <path
-    fill="#34A853"
-    d="M12 21.5c2.63 0 4.84-.87 6.45-2.37l-3.14-2.44c-.87.58-1.98.92-3.31.92-2.54 0-4.69-1.72-5.46-4.03H3.3v2.52A9.74 9.74 0 0 0 12 21.5z"/>
+            Thank you for being part of our journey.
 
-   <path
-    fill="#FBBC05"
-    d="M6.54 13.58A5.86 5.86 0 0 1 6.23 12c0-.55.1-1.08.31-1.58V7.9H3.3A9.5 9.5 0 0 0 2.25 12c0 1.48.35 2.88 1.05 4.1l3.24-2.52z"/>
+            We wish you beautiful moments, unforgettable memories,
+            and countless blessings throughout this festive season
+            and the year ahead.
+        </p>
 
-   <path
-    fill="#EA4335"
-    d="M12 6.39c1.43 0 2.71.49 3.72 1.45l2.79-2.79C16.84 3.47 14.63 2.5 12 2.5a9.74 9.74 0 0 0-8.7 5.4l3.24 2.52C7.31 8.11 9.46 6.39 12 6.39z"/>
+        <p class="wish">
+            Wishing you a magical Christmas!
+        </p>
 
-  </svg>
+        <div class="signature">
+            With love and appreciation
+            <strong>BUSANSO Nation</strong>
+        </div>
 
-  Continue with Google
-
- </button>
-
- <!-- ALTERNATIVE NAME AND NUMBER LOGIN -->
- <a
-  id="nameNumberLogin"
-  class="name-number-login"
-  href="https://www.busanso.com/auth">
-
-  SIGN IN WITH NAME AND NUMBER
-
- </a>
-
- <div id="status" class="status"></div>
-
- <div class="gold-line"></div>
-
- <div class="footer">
-  SECURE SIGN-IN • BUSANSO NATION
- </div>
-
+    </section>
 </main>
 
 <script>
-(function(){
+// Generate falling snowflakes
+const snow = document.getElementById("snow");
 
-"use strict";
+for (let i = 0; i < 42; i++) {
+    const flake = document.createElement("span");
 
-/* ============================================================
-   BUSANSO SUPABASE CONFIGURATION
-============================================================ */
+    flake.className = "flake";
+    flake.textContent = Math.random() > 0.5 ? "❄" : "✧";
 
-const SUPABASE_URL =
- "https://dhkfhhybzcxdeoalcfqx.supabase.co";
+    flake.style.left = Math.random() * 100 + "vw";
+    flake.style.fontSize = (8 + Math.random() * 15) + "px";
+    flake.style.animationDuration = (7 + Math.random() * 12) + "s";
+    flake.style.animationDelay = (-Math.random() * 18) + "s";
 
-const SUPABASE_KEY =
- "sb_publishable_Rjm3T44VKTeuOF2yJS5rMw_xDfwPjuG";
-
-/* ============================================================
-   APP / WEB MODE
-============================================================ */
-
-const params = new URLSearchParams(
- window.location.search
-);
-
-const isAppMode = params.get("app") === "1";
-
-/* ============================================================
-   REDIRECT URLS
-============================================================ */
-
-const WEB_REDIRECT_URL =
- "https://busansoanimations-cloud.github.io/testbusanso/auth.html";
-
-const APP_REDIRECT_URL =
- "busanso://auth/callback";
-
-const REDIRECT_URL =
- isAppMode ? APP_REDIRECT_URL : WEB_REDIRECT_URL;
-
-/* ============================================================
-   SUPABASE CLIENT
-============================================================ */
-
-const supabase = window.supabase.createClient(
- SUPABASE_URL,
- SUPABASE_KEY,
- {
-  auth:{
-   persistSession:true,
-   autoRefreshToken:true,
-
-   detectSessionInUrl:!isAppMode,
-
-   flowType:"pkce",
-
-   storageKey:"busanso-auth"
-  }
- }
-);
-
-/* ============================================================
-   ELEMENTS
-============================================================ */
-
-const button =
- document.getElementById("googleButton");
-
-const status =
- document.getElementById("status");
-
-/* ============================================================
-   STATUS
-============================================================ */
-
-function setStatus(message){
- if(status){
-  status.textContent = message || "";
- }
+    snow.appendChild(flake);
 }
 
-/* ============================================================
-   SAVE AUTH USER
-============================================================ */
-
-function saveAuthUser(user){
-
- if(!user){
-  return;
- }
-
- try{
-
-  localStorage.setItem(
-   "auth_user_id",
-   user.id
-  );
-
-  localStorage.setItem(
-   "supabase_auth_user_id",
-   user.id
-  );
-
-  localStorage.setItem(
-   "email",
-   user.email || ""
-  );
-
-  const metadata = user.user_metadata || {};
-
-  const name =
-   metadata.full_name ||
-   metadata.name ||
-   (
-    user.email
-     ? user.email.split("@")[0]
-     : ""
-   );
-
-  if(name){
-
-   localStorage.setItem("name",name);
-
-   localStorage.setItem("username",name);
-
-  }
-
-  localStorage.setItem("loggedIn","true");
-
-  localStorage.setItem("isLoggedIn","true");
-
- }catch(error){
-
-  console.warn(
-   "Local auth save failed:",
-   error
-  );
-
- }
-
-}
-
-/* ============================================================
-   LOAD OR CREATE BUSANSO PROFILE
-
-   IMPORTANT:
-   Existing profiles are never overwritten.
-
-   Missing profiles are created using the authenticated
-   Supabase user ID.
-============================================================ */
-
-async function loadProfile(user){
-
- if(!user){
-  return null;
- }
-
- try{
-
-  /* FIRST: CHECK FOR EXISTING PROFILE */
-
-  let result = await supabase
-   .from("profiles")
-   .select("*")
-   .eq("auth_user_id",user.id)
-   .maybeSingle();
-
-  if(result.error){
-
-   console.warn(
-    "Profile lookup:",
-    result.error
-   );
-
-   return null;
-
-  }
-
-  let profile = result.data;
-
-  /* ========================================================
-     CREATE PROFILE IF IT DOES NOT EXIST
-  ======================================================== */
-
-  if(!profile){
-
-   const metadata = user.user_metadata || {};
-
-   const displayName =
-    metadata.full_name ||
-    metadata.name ||
-    (
-     user.email
-      ? user.email.split("@")[0]
-      : "BUSANSO User"
-    );
-
-   const newProfile = {
-
-    auth_user_id:user.id,
-
-    email:user.email || "",
-
-    name:displayName
-
-   };
-
-   /*
-    * INSERT ONLY.
-    * Never UPSERT an existing profile.
-    */
-
-   const created = await supabase
-    .from("profiles")
-    .insert(newProfile)
-    .select("*")
-    .maybeSingle();
-
-   if(created.error){
-
-    console.error(
-     "BUSANSO profile creation failed:",
-     created.error
-    );
-
-    setStatus(
-     "Signed in, but your BUSANSO profile could not be created. Please contact support."
-    );
-
-    return null;
-
-   }
-
-   profile = created.data;
-
-   console.log(
-    "BUSANSO profile created for:",
-    user.id
-   );
-
-  }
-
-  /* ========================================================
-     SAVE PROFILE LOCALLY
-  ======================================================== */
-
-  if(profile){
-
-   try{
-
-    localStorage.setItem(
-     "profile",
-     JSON.stringify(profile)
-    );
-
-    localStorage.setItem(
-     "busanso_profile",
-     JSON.stringify(profile)
-    );
-
-    if(profile.id != null){
-
-     localStorage.setItem(
-      "profile_id",
-      String(profile.id)
-     );
-
-     localStorage.setItem(
-      "user_id",
-      String(profile.id)
-     );
-
-    }
-
-    if(profile.name){
-
-     localStorage.setItem(
-      "name",
-      profile.name
-     );
-
-     localStorage.setItem(
-      "username",
-      profile.name
-     );
-
-    }
-
-    localStorage.setItem(
-     "membership",
-     profile.membership || "free"
-    );
-
-    localStorage.setItem(
-     "package_type",
-     profile.package_type || ""
-    );
-
-    localStorage.setItem(
-     "expires_at",
-     profile.expires_at || ""
-    );
-
-    localStorage.setItem(
-     "account_status",
-     profile.account_status || "active"
-    );
-
-    localStorage.setItem(
-     "paid_status",
-     profile.paid_status || ""
-    );
-
-    localStorage.setItem(
-     "role",
-     profile.role || "user"
-    );
-
-    localStorage.setItem(
-     "loggedIn",
-     "true"
-    );
-
-    localStorage.setItem(
-     "isLoggedIn",
-     "true"
-    );
-
-   }catch(error){
-
-    console.warn(
-     "Profile local save failed:",
-     error
-    );
-
-   }
-
-  }
-
-  return profile;
-
- }catch(error){
-
-  console.warn(
-   "Profile lookup failed:",
-   error
-  );
-
-  return null;
-
- }
-
-}
-
-/* ============================================================
-   GO HOME
-============================================================ */
-
-function goHome(){
-
- if(isAppMode){
-
-  window.location.replace("home.html?app=1");
-
- }else{
-
-  window.location.replace("home.html");
-
- }
-
-}
-
-/* ============================================================
-   FINISH LOGIN
-============================================================ */
-
-async function finishLogin(user){
-
- if(!user){
-
-  throw new Error(
-   "Google account information was not received."
-  );
-
- }
-
- saveAuthUser(user);
-
- /*
-  * Load existing BUSANSO profile.
-  * Automatically create it if missing.
-  */
-
- await loadProfile(user);
-
- setStatus(
-  "Signed in. Opening BUSANSO..."
- );
-
- setTimeout(goHome,300);
-
-}
-
-/* ============================================================
-   PROCESS NATIVE GOOGLE CALLBACK
-============================================================ */
-
-async function processOAuthCallback(callbackUrl){
-
- console.log(
-  "BUSANSO OAuth callback:",
-  callbackUrl
- );
-
- try{
-
-  if(!callbackUrl){
-
-   throw new Error(
-    "Empty Google callback."
-   );
-
-  }
-
-  const url = new URL(callbackUrl);
-
-  const error =
-   url.searchParams.get("error");
-
-  const errorDescription =
-   url.searchParams.get("error_description");
-
-  if(error){
-
-   throw new Error(
-    errorDescription || error
-   );
-
-  }
-
-  const code =
-   url.searchParams.get("code");
-
-  if(!code){
-
-   throw new Error(
-    "No Google authorization code was received."
-   );
-
-  }
-
-  setStatus(
-   "Completing Google sign-in..."
-  );
-
-  const result =
-   await supabase.auth.exchangeCodeForSession(code);
-
-  if(result.error){
-
-   throw result.error;
-
-  }
-
-  const session =
-   result.data && result.data.session;
-
-  if(!session || !session.user){
-
-   throw new Error(
-    "Google session was not created."
-   );
-
-  }
-
-  console.log(
-   "BUSANSO Google session created:",
-   session.user.id
-  );
-
-  await finishLogin(session.user);
-
- }catch(error){
-
-  console.error(
-   "BUSANSO OAuth callback error:",
-   error
-  );
-
-  if(button){
-
-   button.disabled = false;
-
-  }
-
-  setStatus(
-   error.message || "Google sign-in failed."
-  );
-
- }
-
-}
-
-/* ============================================================
-   ANDROID CALLBACK EVENT
-============================================================ */
-
-window.addEventListener(
- "busansoOAuthCallback",
- function(event){
-
-  console.log(
-   "BUSANSO native OAuth event received"
-  );
-
-  if(
-   event &&
-   event.detail &&
-   event.detail.url
-  ){
-
-   processOAuthCallback(
-    event.detail.url
-   );
-
-  }
-
- }
-);
-
-/* ============================================================
-   CHECK EXISTING SESSION
-
-   Automatically logs in users who already have
-   a valid Supabase session.
-============================================================ */
-
-async function checkSession(){
-
- try{
-
-  const result =
-   await supabase.auth.getSession();
-
-  if(result.error){
-
-   console.error(
-    "Session error:",
-    result.error
-   );
-
-   return false;
-
-  }
-
-  const session =
-   result.data && result.data.session;
-
-  if(!session || !session.user){
-
-   return false;
-
-  }
-
-  console.log(
-   "Existing BUSANSO session found"
-  );
-
-  await finishLogin(session.user);
-
-  return true;
-
- }catch(error){
-
-  console.error(
-   "Session check failed:",
-   error
-  );
-
-  return false;
-
- }
-
-}
-
-/* ============================================================
-   GOOGLE SIGN-IN
-============================================================ */
-
-button.addEventListener(
- "click",
- async function(){
-
-  button.disabled = true;
-
-  setStatus(
-   "Connecting to Google..."
-  );
-
-  try{
-
-   const result =
-    await supabase.auth.signInWithOAuth({
-
-     provider:"google",
-
-     options:{
-
-      redirectTo:REDIRECT_URL,
-
-      queryParams:{
-       prompt:"select_account"
-      },
-
-      skipBrowserRedirect:false
-
-     }
-
-    });
-
-   if(result.error){
-
-    throw result.error;
-
-   }
-
-   console.log(
-    "Google OAuth started"
-   );
-
-  }catch(error){
-
-   console.error(
-    "Google OAuth error:",
-    error
-   );
-
-   button.disabled = false;
-
-   setStatus(
-    error.message || "Google sign-in failed."
-   );
-
-  }
-
- }
-);
-
-/* ============================================================
-   AUTH STATE CHANGE
-
-   Handles normal web sessions and restored sessions.
-============================================================ */
-
-supabase.auth.onAuthStateChange(
- function(event,session){
-
-  console.log(
-   "BUSANSO AUTH:",
-   event
-  );
-
-  if(
-   session &&
-   (
-    event === "SIGNED_IN" ||
-    event === "INITIAL_SESSION"
-   )
-  ){
-
-   /*
-    * Don't interfere with an Android callback
-    * that is currently being exchanged.
-    */
-
-   if(window.__busansoOAuthProcessing){
-
-    return;
-
-   }
-
-   saveAuthUser(session.user);
-
-   setStatus(
-    "Signed in. Opening BUSANSO..."
-   );
-
-   setTimeout(
-    function(){
-
-     goHome();
-
-    },
-    300
-   );
-
-  }
-
- }
-);
-
-/* ============================================================
-   MARK CALLBACK PROCESSING
-============================================================ */
-
-const originalProcessOAuthCallback =
- processOAuthCallback;
-
-window.__busansoOAuthProcessing = false;
-
-/* ============================================================
-   STARTUP
-============================================================ */
-
-(async function(){
-
- /*
-  * ANDROID APP MODE
-  */
-
- if(isAppMode){
-
-  console.log(
-   "BUSANSO running in ANDROID APP mode"
-  );
-
-  await checkSession();
-
-  return;
-
- }
-
- /*
-  * NORMAL WEBSITE MODE
-  */
-
- console.log(
-  "BUSANSO running in WEB mode"
- );
-
- await checkSession();
-
-})();
-
-})();
+// Redirect to BUSANSO home after 3 seconds
+setTimeout(function () {
+    window.location.replace("https://www.busanso.com/home");
+}, 3000);
 </script>
 
 </body>
